@@ -1,0 +1,217 @@
+You are labelling customer messages sent to a bank's support chat. Do not open, read or search any file, and do not use any tool: everything you need is below.
+
+Give each message exactly one of these 10 intent labels (use the label string exactly):
+card_arrival: The customer is waiting for a card that has not arrived yet.
+card_delivery_estimate: The customer asks how long card delivery takes.
+card_not_working: The customer's card does not work.
+declined_card_payment: A card payment was declined.
+pending_transfer: A transfer is shown as pending.
+transfer_not_received_by_recipient: The recipient has not received a transfer.
+pending_top_up: A top-up is shown as pending.
+top_up_failed: A top-up did not work.
+card_payment_fee_charged: The customer was charged a fee for a card payment.
+extra_charge_on_statement: The customer sees an extra charge on the statement.
+
+This dataset has its own labelling conventions. Before each message you get the 5 most similar messages from a labelled reference set, with their labels; follow the conventions they show.
+
+Similar labelled messages:
+  "How long will my transfer be pending?" -> pending_transfer
+  "How long will my top-up be pending?" -> pending_top_up
+  "How can I get my card to work?" -> card_not_working
+  "How long will my transfer stay pending?" -> pending_transfer
+  "How long will it take to have my card mailed to me?" -> card_delivery_estimate
+Message to label: t175 | How long until my card will get here?
+
+Similar labelled messages:
+  "My account was charged a fee. When did you start charging extra for card payments?" -> card_payment_fee_charged
+  "Why was I charged a fee for my card payment?" -> card_payment_fee_charged
+  "Why was I charged an extra fee when using the card?" -> card_payment_fee_charged
+  "I didn't know I was going to get charged to use my card." -> card_payment_fee_charged
+  "I saw a fee on my app from one of my payments and I wasn't sure where it came from. Is there a way you can tell me when there's an additional fee for my payments?" -> card_payment_fee_charged
+Message to label: t192 | I have been charged a fee, I didn't know about this fee before! When do you charge extra for card payments?
+
+Similar labelled messages:
+  "Why was I charged a fee for my card payment?" -> card_payment_fee_charged
+  "I see I was charged $1 for a transaction." -> extra_charge_on_statement
+  "I do not know why I was charged for the $1 transaction." -> extra_charge_on_statement
+  "Why was I charged an extra fee when using the card?" -> card_payment_fee_charged
+  "When using my card I was charged a fee for doing so, why?" -> card_payment_fee_charged
+Message to label: t088 | why was i charged a small amount
+
+Similar labelled messages:
+  "How long do top-ups take to go through" -> pending_top_up
+  "I've been waiting a while for my card, is there a way to know when it will arrive?" -> card_arrival
+  "I have been waiting for my top-up to complete and it still hasn't gone through." -> pending_top_up
+  "I am still waiting for a money transfer to process." -> pending_transfer
+  "How long does it take for a top up to be approved?" -> pending_top_up
+Message to label: t127 | How long should it take for a transfer to go through? I have been waiting a while.
+
+Similar labelled messages:
+  "Is there a problem with the top up system? My transaction hasn't gone through properly" -> pending_top_up
+  "I don't know why my credit card was declined while I was trying to top-up. Was it something on my end or was there something wrong with the top-up function?" -> top_up_failed
+  "Can you tell me why my credit card was declined while trying to top-up?" -> top_up_failed
+  "I need help with understanding why my card is not working." -> card_not_working
+  "why is top up pending" -> pending_top_up
+Message to label: t135 | I have been trying unsuccessfully to top-up my card.  Is the system down or not working properly?
+
+Similar labelled messages:
+  "Why was I charged an extra fee when using the card?" -> card_payment_fee_charged
+  "There was an extra fee when I paid with the card." -> card_payment_fee_charged
+  "I don't understand why I was charged an additional fee for this service. Can you clarify?" -> card_payment_fee_charged
+  "Why was I charged a fee for my card payment?" -> card_payment_fee_charged
+  "I noticed an extra fee when I paid with my card." -> card_payment_fee_charged
+Message to label: t021 | Why was I charged an additional fee when paying with card?
+
+Similar labelled messages:
+  "I completed a transfer within the UK two days ago, but it is still not showing received.  I have verified the account number is correct already.  Is there anything else I need to do or is there a problem?" -> transfer_not_received_by_recipient
+  "Hello, I went ahead and checked my account details to be sure, and they are definitely correct.  I've had a transfer pending for a while, and I can't understand why it hasn't gone through yet." -> pending_transfer
+  "What is the $1 transaction on my account?" -> extra_charge_on_statement
+  "There is a pending 1£ charge on my statement.  I haven't purchased anything for 1£.  Why is it on my statement?" -> extra_charge_on_statement
+  "I need to find out where the card is that I ordered." -> card_arrival
+Message to label: t063 | Hello, a few days ago I transferred my rent check to my landlord, however, he is saying that it has not gone though. On my end everything looks fine and I double checked the account number. Is there anything else that could be holding up the check?
+
+Similar labelled messages:
+  "Could you please recommend what I should do if my card keeps getting declined?  I planned to top-up today but I am unable to get it to work.  I need a fast solution to this problem." -> top_up_failed
+  "What's the problem? My card keeps getting declined for top up. I need to know what is going on." -> top_up_failed
+  "Why isn't my card working? I was pumped to use my new card but it keeps getting declined. Help please." -> declined_card_payment
+  "Why am I getting charged more for using my card?" -> card_payment_fee_charged
+  "I need to find out where the card is that I ordered." -> card_arrival
+Message to label: t154 | I need assistance finding out why I am unable to top-up my card, it keeps getting refused.  It is extremely imperative I get this resolved quickly.
+
+Similar labelled messages:
+  "Please send my card as quickly as possible." -> card_delivery_estimate
+  "I just made a top-up but it shows as pending! I use your service all the time and have never had a problem before. Why does it keep showing up as pending?" -> pending_top_up
+  "why is top up pending" -> pending_top_up
+  "My top up is pending still" -> pending_top_up
+  "The top up failed" -> top_up_failed
+Message to label: t064 | Please sort your top up! My top up has been pending for an hour already. Can you please make it go through as soon as possible. I really need the money.
+
+Similar labelled messages:
+  "My card payment doesn't work." -> declined_card_payment
+  "Can you tell me why my card is not working? I keep trying to use it but it keeps rejecting my payment. I am being careful and entering the info correctly but it still happens." -> declined_card_payment
+  "Why didn't my card payment work?" -> declined_card_payment
+  "I tried using my credit card with top up but it didn't work! I thought it was supposed to?" -> top_up_failed
+  "My card don't work." -> card_not_working
+Message to label: t077 | I keep trying to make a payment, but it doesn't work.
+
+Similar labelled messages:
+  "Why do I see an extra £1 charge on my statement?" -> extra_charge_on_statement
+  "Why is there a $1 charge on my statement?" -> extra_charge_on_statement
+  "There is a pending 1£ charge on my statement.  I haven't purchased anything for 1£.  Why is it on my statement?" -> extra_charge_on_statement
+  "There is an unexplained $1 charge on my statement, can you please explain this to me?" -> extra_charge_on_statement
+  "Is there a reason there's an extra fee on my statement?" -> extra_charge_on_statement
+Message to label: t093 | There is an extra 1£ charge on my app. Why did you charge me extra?
+
+Similar labelled messages:
+  "How long will it take to have my card mailed to me?" -> card_delivery_estimate
+  "A transfer to my account shows as still pending and I wanted to know how long it is suppose to take to clear." -> pending_transfer
+  "How much time do transfers typically take? I sent money to a friend who needs it urgently. It's been hours and has not gone through." -> transfer_not_received_by_recipient
+  "How long will it take for my top up to work? It's still pending" -> pending_top_up
+  "HOW LONG TO TAKE THE TIME TO SOLVE" -> card_not_working
+Message to label: t117 | I have a friend who needs money as soon as possibly. If I were to transfer it how long will it take to get to her?
+
+Similar labelled messages:
+  "When using my card I was charged a fee for doing so, why?" -> card_payment_fee_charged
+  "Why was I charged a fee for my card payment?" -> card_payment_fee_charged
+  "Why was I charged an extra fee when using the card?" -> card_payment_fee_charged
+  "Why am I getting charged more for using my card?" -> card_payment_fee_charged
+  "I am angry that I got charged for using my card." -> card_payment_fee_charged
+Message to label: t120 | I was charged for using my card?
+
+Similar labelled messages:
+  "The top up failed" -> top_up_failed
+  "Can you tell me why my top-up failed?" -> top_up_failed
+  "Why has my top-up not worked?" -> top_up_failed
+  "My top up is pending still" -> pending_top_up
+  "why is top up pending" -> pending_top_up
+Message to label: t081 | I believe my top up has failed
+
+Similar labelled messages:
+  "Why didn't my card payment work?" -> declined_card_payment
+  "How long do top-ups take to go through" -> pending_top_up
+  "My card payment doesn't work." -> declined_card_payment
+  "I didn't know I was going to get charged to use my card." -> card_payment_fee_charged
+  "Where did the money transfer go?" -> transfer_not_received_by_recipient
+Message to label: t110 | Card payment didn't go through.
+
+Similar labelled messages:
+  "My transfer is still pending, why?" -> pending_transfer
+  "My top up is pending still" -> pending_top_up
+  "Why hasn't arrived yet a transaction I did to my friend?" -> transfer_not_received_by_recipient
+  "Why hasn't my friend's transaction arrive yet?" -> transfer_not_received_by_recipient
+  "why has a transaction to a friend been delayed?" -> transfer_not_received_by_recipient
+Message to label: t137 | Why is the transaction to my friend still pending?
+
+Similar labelled messages:
+  "I added funds to my account but the app didn't process it." -> top_up_failed
+  "I didn't know I was going to get charged to use my card." -> card_payment_fee_charged
+  "Why isn't my card working? I was pumped to use my new card but it keeps getting declined. Help please." -> declined_card_payment
+  "My money transaction can't be seen by the person I sent it to" -> transfer_not_received_by_recipient
+  "Why isn't the recipient seeing the transaction? I just sent the money." -> transfer_not_received_by_recipient
+Message to label: t128 | Even though I added money ey to the card, I couldn't use it
+
+Similar labelled messages:
+  "Why did my credit card get declined for top up?" -> top_up_failed
+  "Why have you declined my card payment?" -> declined_card_payment
+  "Why did I get charged a fee on my card?" -> card_payment_fee_charged
+  "Why did I get charged extra?" -> card_payment_fee_charged
+  "My payment was declined" -> declined_card_payment
+Message to label: t053 | Why did my card payment get declined?
+
+Similar labelled messages:
+  "I didn't know I was going to get charged to use my card." -> card_payment_fee_charged
+  "I tried to top up but the app rejected it." -> top_up_failed
+  "I added funds to my account but the app didn't process it." -> top_up_failed
+  "How can I get my card to work?" -> card_not_working
+  "Can I track the card you sent to me?" -> card_arrival
+Message to label: t171 | Can I use app to reset PIN attempts?
+
+Similar labelled messages:
+  "Will I have to wait much longer for my new card to arrive?" -> card_arrival
+  "I am still waiting for a money transfer to process." -> pending_transfer
+  "A transfer to my account shows as still pending and I wanted to know how long it is suppose to take to clear." -> pending_transfer
+  "How long should I wait for the card to arrive?" -> card_delivery_estimate
+  "I've been waiting a while for my card, is there a way to know when it will arrive?" -> card_arrival
+Message to label: t177 | i've waited 2 days for a transfer to reach a retailers account, am i going to have to wait longer.
+
+Similar labelled messages:
+  "My transfer is still pending, why?" -> pending_transfer
+  "My top up is pending still" -> pending_top_up
+  "I can't figure out why a transfer is still pending?" -> pending_transfer
+  "why is top up pending" -> pending_top_up
+  "How long does my top up pending last?" -> pending_top_up
+Message to label: t017 | Why does it show that my transfer is still pending?
+
+Similar labelled messages:
+  "My card payment has been declined, why?" -> declined_card_payment
+  "Why has my card declined" -> declined_card_payment
+  "Why have you declined my card payment?" -> declined_card_payment
+  "My payment was declined" -> declined_card_payment
+  "Why has my card been charged an extra pound?" -> extra_charge_on_statement
+Message to label: t141 | my card payment has been declined, do you know why?
+
+Similar labelled messages:
+  "Please help me!  My physical card isn't working right." -> card_not_working
+  "Need help to get my card to work." -> card_not_working
+  "I need help with understanding why my card is not working." -> card_not_working
+  "I need to find out where the card is that I ordered." -> card_arrival
+  "I need to know why a money transfer is available." -> pending_transfer
+Message to label: t193 | I need my card right away.
+
+Similar labelled messages:
+  "How much time do transfers typically take? I sent money to a friend who needs it urgently. It's been hours and has not gone through." -> transfer_not_received_by_recipient
+  "A transfer to my account shows as still pending and I wanted to know how long it is suppose to take to clear." -> pending_transfer
+  "How long will it take for my top up to work? It's still pending" -> pending_top_up
+  "How long does it take for a top up to be approved?" -> pending_top_up
+  "How long does EU transfer take? I bought something online a couple days ago , sent the money immediately online but the seller says it is still not there yet" -> pending_transfer
+Message to label: t096 | How long does it typically take a transfer to go through?  I sent some money to a friend earlier today, and she really needs it.  It still is a pending transfer, even though I sent it a few hours ago.
+
+Similar labelled messages:
+  "€1 was in my statement as an extra fee." -> extra_charge_on_statement
+  "Where did this extra €1 fee on my statement come from?" -> extra_charge_on_statement
+  "Is there a reason there's an extra fee on my statement?" -> extra_charge_on_statement
+  "I was spending cash with my card and got a fee." -> card_payment_fee_charged
+  "Why do I see an extra £1 charge on my statement?" -> extra_charge_on_statement
+Message to label: t049 | I got a €1 extra fee in my statement
+
+Reply with ONLY CSV lines in the form id,label for every message to label above, one per line, no header and no other text.

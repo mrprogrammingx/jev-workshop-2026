@@ -1,0 +1,1558 @@
+{
+ "id": "r0031",
+ "version": "agent:retrieval-opus",
+ "split": "train",
+ "comment": "round 5 step 1: retrieval few-shot (k=5, batch excluded) blind Opus agent on all 200 train rows",
+ "created_at": "2026-12-02T20:52:47+04:00",
+ "n": 200,
+ "failed": 0,
+ "accuracy": 0.9,
+ "macro_f1": 0.8957477525417724,
+ "tokens_in": 30105,
+ "tokens_out": 1298,
+ "cost_usd": 0.146389,
+ "cost_per_1000": 0.731945,
+ "confusion": {
+  "card_arrival": {
+   "card_arrival": 20,
+   "card_delivery_estimate": 1
+  },
+  "card_delivery_estimate": {
+   "card_arrival": 3,
+   "card_delivery_estimate": 12
+  },
+  "card_not_working": {
+   "card_not_working": 12,
+   "pending_transfer": 1,
+   "declined_card_payment": 2
+  },
+  "declined_card_payment": {
+   "declined_card_payment": 20
+  },
+  "pending_transfer": {
+   "pending_transfer": 19,
+   "transfer_not_received_by_recipient": 1
+  },
+  "transfer_not_received_by_recipient": {
+   "transfer_not_received_by_recipient": 21,
+   "pending_transfer": 2
+  },
+  "pending_top_up": {
+   "pending_top_up": 15,
+   "top_up_failed": 4,
+   "pending_transfer": 1
+  },
+  "top_up_failed": {
+   "top_up_failed": 17,
+   "pending_top_up": 2
+  },
+  "card_payment_fee_charged": {
+   "card_payment_fee_charged": 23,
+   "extra_charge_on_statement": 2
+  },
+  "extra_charge_on_statement": {
+   "extra_charge_on_statement": 21,
+   "card_payment_fee_charged": 1
+  }
+ },
+ "top_pairs": [
+  {
+   "true": "pending_top_up",
+   "pred": "top_up_failed",
+   "count": 4
+  },
+  {
+   "true": "card_delivery_estimate",
+   "pred": "card_arrival",
+   "count": 3
+  },
+  {
+   "true": "card_not_working",
+   "pred": "declined_card_payment",
+   "count": 2
+  },
+  {
+   "true": "card_payment_fee_charged",
+   "pred": "extra_charge_on_statement",
+   "count": 2
+  },
+  {
+   "true": "top_up_failed",
+   "pred": "pending_top_up",
+   "count": 2
+  }
+ ],
+ "per_intent": {
+  "card_arrival": {
+   "support": 21,
+   "precision": 0.8695652173913043,
+   "recall": 0.9523809523809523,
+   "f1": 0.909090909090909
+  },
+  "card_delivery_estimate": {
+   "support": 15,
+   "precision": 0.9230769230769231,
+   "recall": 0.8,
+   "f1": 0.8571428571428571
+  },
+  "card_not_working": {
+   "support": 15,
+   "precision": 1.0,
+   "recall": 0.8,
+   "f1": 0.888888888888889
+  },
+  "declined_card_payment": {
+   "support": 20,
+   "precision": 0.9090909090909091,
+   "recall": 1.0,
+   "f1": 0.9523809523809523
+  },
+  "pending_transfer": {
+   "support": 20,
+   "precision": 0.8260869565217391,
+   "recall": 0.95,
+   "f1": 0.8837209302325583
+  },
+  "transfer_not_received_by_recipient": {
+   "support": 23,
+   "precision": 0.9545454545454546,
+   "recall": 0.9130434782608695,
+   "f1": 0.9333333333333332
+  },
+  "pending_top_up": {
+   "support": 20,
+   "precision": 0.8823529411764706,
+   "recall": 0.75,
+   "f1": 0.8108108108108107
+  },
+  "top_up_failed": {
+   "support": 19,
+   "precision": 0.8095238095238095,
+   "recall": 0.8947368421052632,
+   "f1": 0.8500000000000001
+  },
+  "card_payment_fee_charged": {
+   "support": 25,
+   "precision": 0.9583333333333334,
+   "recall": 0.92,
+   "f1": 0.9387755102040817
+  },
+  "extra_charge_on_statement": {
+   "support": 22,
+   "precision": 0.9130434782608695,
+   "recall": 0.9545454545454546,
+   "f1": 0.9333333333333332
+  }
+ },
+ "engine": "agent",
+ "model": "claude-opus-5-5 (blind, retrieval k=5)",
+ "cost_is_estimate": true,
+ "agent_prices": {
+  "input_per_1m": 4.0,
+  "output_per_1m": 20.0
+ },
+ "fixed_vs_jev": 21,
+ "broken_vs_jev": 6,
+ "predictions": [
+  {
+   "id": "t001",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "text": "My credit card was just denied for top up! Can you tell me why this happened and what's going on?"
+  },
+  {
+   "id": "t002",
+   "label": "card_delivery_estimate",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "How long should I wait for the card to arrive?"
+  },
+  {
+   "id": "t003",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "I need to find out where the card is that I ordered."
+  },
+  {
+   "id": "t004",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "There was an extra fee when I paid with the card."
+  },
+  {
+   "id": "t005",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "text": "My credit card was declined for top-up. Can you see if there is enough funds in my account?"
+  },
+  {
+   "id": "t006",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "If I ordered my new card last week, how much longer should I wait to receive it?"
+  },
+  {
+   "id": "t007",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "Why isn't the transfer I made to a friend showing?"
+  },
+  {
+   "id": "t008",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "I sent money and the recipient has not received their money after two weeks."
+  },
+  {
+   "id": "t009",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": null,
+   "text": "I just made a top-up but it shows as pending! I use your service all the time and have never had a problem before. Why does it keep showing up as pending?"
+  },
+  {
+   "id": "t010",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "I was overcharged an additional pound."
+  },
+  {
+   "id": "t011",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "How long is a transfer in the pending status?"
+  },
+  {
+   "id": "t012",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "I had a problem with my card payment, can you help?"
+  },
+  {
+   "id": "t013",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "I completed a transfer within the UK two days ago, but it is still not showing received.  I have verified the account number is correct already.  Is there anything else I need to do or is there a problem?"
+  },
+  {
+   "id": "t014",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "I bought something online a couple days ago, sent the money immediately online but the seller says it's still not there yet. How long do EU transfers actually take?"
+  },
+  {
+   "id": "t015",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "Why doesn't the person I sent money to see that transfer yet?"
+  },
+  {
+   "id": "t016",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "My transfer is still pending, why?"
+  },
+  {
+   "id": "t017",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "Why does it show that my transfer is still pending?"
+  },
+  {
+   "id": "t018",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "Why didn't my card payment work?"
+  },
+  {
+   "id": "t019",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "My transaction has not been received. When are you going to process it?"
+  },
+  {
+   "id": "t020",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "Hello, there seems to be a billing mistake associated with my account.  My app was charged $1 more than it should have.  Could you please explain why this may have happened?"
+  },
+  {
+   "id": "t021",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "Why was I charged an additional fee when paying with card?"
+  },
+  {
+   "id": "t022",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "What is the status of my card's delivery?"
+  },
+  {
+   "id": "t023",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "How can I tell if there will be a fee added to my payment or not?"
+  },
+  {
+   "id": "t024",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "Can you tell me why I haven't received my new card yet?"
+  },
+  {
+   "id": "t025",
+   "label": "top_up_failed",
+   "pred": "pending_top_up",
+   "confidence": null,
+   "text": "I added funds to my account but the app didn't process it."
+  },
+  {
+   "id": "t026",
+   "label": "card_payment_fee_charged",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "I don't understand why I was charged an additional fee for this service. Can you clarify?"
+  },
+  {
+   "id": "t027",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "Why is this fee being charged to me after using my card?"
+  },
+  {
+   "id": "t028",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "Why do some of my payments have fees?  I don't understand."
+  },
+  {
+   "id": "t029",
+   "label": "pending_top_up",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "text": "Is there a problem with the top up system? My transaction hasn't gone through properly"
+  },
+  {
+   "id": "t030",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": null,
+   "text": "My card don't work."
+  },
+  {
+   "id": "t031",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": null,
+   "text": "I have been waiting for my top-up to complete and it still hasn't gone through."
+  },
+  {
+   "id": "t032",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": null,
+   "text": "How long do top-ups take to go through"
+  },
+  {
+   "id": "t033",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "Hi, Today i have tried to make payment by my new card, but payment got declined many times. I am very disappointed, please look into this."
+  },
+  {
+   "id": "t034",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": null,
+   "text": "I am having problems with my physical card."
+  },
+  {
+   "id": "t035",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "The card payment is declined.  Please inform me why."
+  },
+  {
+   "id": "t036",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "My money transaction can't be seen by the person I sent it to"
+  },
+  {
+   "id": "t037",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "How long should it take for my new card to arrive in them mail? What should I do if I never receive it?"
+  },
+  {
+   "id": "t038",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "text": "I don't think my top up worked"
+  },
+  {
+   "id": "t039",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": null,
+   "text": "My top up is pending still"
+  },
+  {
+   "id": "t040",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "Why hasn't my friend's transaction arrive yet?"
+  },
+  {
+   "id": "t041",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "I made a transfer and they haven't received the money I sent them."
+  },
+  {
+   "id": "t042",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": null,
+   "text": "Can you help me with my card, I think it's broke."
+  },
+  {
+   "id": "t043",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "Hi, is everything in good standing with my card? I am receiving multiple \"decline\" messages."
+  },
+  {
+   "id": "t044",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "Why would a card payment be declined?"
+  },
+  {
+   "id": "t045",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "text": "I don't know why my credit card was declined while I was trying to top-up. Was it something on my end or was there something wrong with the top-up function?"
+  },
+  {
+   "id": "t046",
+   "label": "pending_top_up",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "text": "How long after a failed topup will funds refurn to account"
+  },
+  {
+   "id": "t047",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "When will my new card arrive?"
+  },
+  {
+   "id": "t048",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "When will I recieve my new card?"
+  },
+  {
+   "id": "t049",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "I got a €1 extra fee in my statement"
+  },
+  {
+   "id": "t050",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "Should I keep waiting for my card to be delivered?"
+  },
+  {
+   "id": "t051",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "If my card payment isn't working what do I do?"
+  },
+  {
+   "id": "t052",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": null,
+   "text": "How can I get my card to work?"
+  },
+  {
+   "id": "t053",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "Why did my card payment get declined?"
+  },
+  {
+   "id": "t054",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "text": "What's the problem? My card keeps getting declined for top up. I need to know what is going on."
+  },
+  {
+   "id": "t055",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": null,
+   "text": "What is the estimated date for delivery to US?"
+  },
+  {
+   "id": "t056",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "My transfer hasn't arrived"
+  },
+  {
+   "id": "t057",
+   "label": "card_payment_fee_charged",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "Why did I get charged extra?"
+  },
+  {
+   "id": "t058",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "Is there a reason my new card hasn't arrived?"
+  },
+  {
+   "id": "t059",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": null,
+   "text": "why is top up pending"
+  },
+  {
+   "id": "t060",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "how to track the card you sent"
+  },
+  {
+   "id": "t061",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": null,
+   "text": "Can you tell me how long it takes for a new card to come?"
+  },
+  {
+   "id": "t062",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": null,
+   "text": "How long is delivery to the US?"
+  },
+  {
+   "id": "t063",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "Hello, a few days ago I transferred my rent check to my landlord, however, he is saying that it has not gone though. On my end everything looks fine and I double checked the account number. Is there anything else that could be holding up the check?"
+  },
+  {
+   "id": "t064",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": null,
+   "text": "Please sort your top up! My top up has been pending for an hour already. Can you please make it go through as soon as possible. I really need the money."
+  },
+  {
+   "id": "t065",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "Why isn't my pending transfer finished?"
+  },
+  {
+   "id": "t066",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "Why has my card been charged an extra pound?"
+  },
+  {
+   "id": "t067",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "Can you tell me why my card payment did not work?"
+  },
+  {
+   "id": "t068",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": null,
+   "text": "Please help me!  My physical card isn't working right."
+  },
+  {
+   "id": "t069",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "Is there a reason there's an extra fee on my statement?"
+  },
+  {
+   "id": "t070",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": null,
+   "text": "When are cards shipped?"
+  },
+  {
+   "id": "t071",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "Can I track my card while it is in the process of delivery?"
+  },
+  {
+   "id": "t072",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "Is it possible to track the card you sent me?"
+  },
+  {
+   "id": "t073",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "Why am I getting charged more for using my card?"
+  },
+  {
+   "id": "t074",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "text": "I tried to top up but the app rejected it."
+  },
+  {
+   "id": "t075",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": null,
+   "text": "Something's wrong my card won't work."
+  },
+  {
+   "id": "t076",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "My card payment has been declined, why?"
+  },
+  {
+   "id": "t077",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "I keep trying to make a payment, but it doesn't work."
+  },
+  {
+   "id": "t078",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "What is the $1 transaction on my account?"
+  },
+  {
+   "id": "t079",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "What's the tracking on the card you sent?"
+  },
+  {
+   "id": "t080",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "How long will my transfer stay pending?"
+  },
+  {
+   "id": "t081",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "text": "I believe my top up has failed"
+  },
+  {
+   "id": "t082",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": null,
+   "text": "How long does it take for a top up to be approved?"
+  },
+  {
+   "id": "t083",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": null,
+   "text": "i put money on my card and i dont see it on the balance"
+  },
+  {
+   "id": "t084",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "I was issued a card about a week ago. why hasn't it come in yet?"
+  },
+  {
+   "id": "t085",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": null,
+   "text": "Can it be delivered on a certain date?"
+  },
+  {
+   "id": "t086",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "When using my card I was charged a fee for doing so, why?"
+  },
+  {
+   "id": "t087",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "text": "Can you tell me why my top-up failed?"
+  },
+  {
+   "id": "t088",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "why was i charged a small amount"
+  },
+  {
+   "id": "t089",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": null,
+   "text": "How long does my top up pending last?"
+  },
+  {
+   "id": "t090",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "I need to know why a money transfer is available."
+  },
+  {
+   "id": "t091",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "text": "Why has my top-up not worked?"
+  },
+  {
+   "id": "t092",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": null,
+   "text": "Top-up is loaded into the card and no update."
+  },
+  {
+   "id": "t093",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "There is an extra 1£ charge on my app. Why did you charge me extra?"
+  },
+  {
+   "id": "t094",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "How long will my transfer be pending?"
+  },
+  {
+   "id": "t095",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "text": "Can you tell me why my credit card was declined while trying to top-up?"
+  },
+  {
+   "id": "t096",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "How long does it typically take a transfer to go through?  I sent some money to a friend earlier today, and she really needs it.  It still is a pending transfer, even though I sent it a few hours ago."
+  },
+  {
+   "id": "t097",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "I had to pay one pound more than the set price!"
+  },
+  {
+   "id": "t098",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "How do I see what fees I am supposed to be charged on my account? I've noticed fees on some transactions, but not on others. This is very confusing and I cannot find a pattern to what I am being charged?"
+  },
+  {
+   "id": "t099",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "My statement shows a 1£ purchase pending. I do not remember making this purchase, please let me know what this is about."
+  },
+  {
+   "id": "t100",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "I am being charged a pound out of nowhere. What is this?"
+  },
+  {
+   "id": "t101",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": null,
+   "text": "can I choose delivery times to suite me?"
+  },
+  {
+   "id": "t102",
+   "label": "card_arrival",
+   "pred": "card_delivery_estimate",
+   "confidence": null,
+   "text": "What's the expected wait time to recieve my new card?"
+  },
+  {
+   "id": "t103",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": null,
+   "text": "Please send my card as quickly as possible."
+  },
+  {
+   "id": "t104",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": null,
+   "text": "I topped up and went to buy something, but it says that my funds are pending. Is there a way to quicken this process?"
+  },
+  {
+   "id": "t105",
+   "label": "card_not_working",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "HOW LONG TO TAKE THE TIME TO SOLVE"
+  },
+  {
+   "id": "t106",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "I paid with my card and was charged extra"
+  },
+  {
+   "id": "t107",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "Why do I have to pay extra for using my card?"
+  },
+  {
+   "id": "t108",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "Why has my card declined"
+  },
+  {
+   "id": "t109",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "The money has not yet been placed in recipients account."
+  },
+  {
+   "id": "t110",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "Card payment didn't go through."
+  },
+  {
+   "id": "t111",
+   "label": "pending_top_up",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "text": "The top-up is broken."
+  },
+  {
+   "id": "t112",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "I am still waiting for a money transfer to process."
+  },
+  {
+   "id": "t113",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "Why was I charged a fee for my card payment?"
+  },
+  {
+   "id": "t114",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "How long does EU transfer take? I bought something online a couple days ago , sent the money immediately online but the seller says it is still not there yet"
+  },
+  {
+   "id": "t115",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "Why isn't my card working? I was pumped to use my new card but it keeps getting declined. Help please."
+  },
+  {
+   "id": "t116",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "I noticed an extra fee when I paid with my card."
+  },
+  {
+   "id": "t117",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "I have a friend who needs money as soon as possibly. If I were to transfer it how long will it take to get to her?"
+  },
+  {
+   "id": "t118",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": null,
+   "text": "Can you tell me whats going on with my card it seems to be not working?"
+  },
+  {
+   "id": "t119",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "I recently purchased something and the seller says my money has not arrived yet. It was in EU's. How long does this take?"
+  },
+  {
+   "id": "t120",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "I was charged for using my card?"
+  },
+  {
+   "id": "t121",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "text": "My top up was denied"
+  },
+  {
+   "id": "t122",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "My card payment doesn't work."
+  },
+  {
+   "id": "t123",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "I can't figure out why a transfer is still pending?"
+  },
+  {
+   "id": "t124",
+   "label": "pending_top_up",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "My money hasn't been deposited yet. When will it be?"
+  },
+  {
+   "id": "t125",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "why has a transaction to a friend been delayed?"
+  },
+  {
+   "id": "t126",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": null,
+   "text": "When can I expect my card? I live in the US."
+  },
+  {
+   "id": "t127",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "How long should it take for a transfer to go through? I have been waiting a while."
+  },
+  {
+   "id": "t128",
+   "label": "pending_top_up",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "text": "Even though I added money ey to the card, I couldn't use it"
+  },
+  {
+   "id": "t129",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "text": "Could you please recommend what I should do if my card keeps getting declined?  I planned to top-up today but I am unable to get it to work.  I need a fast solution to this problem."
+  },
+  {
+   "id": "t130",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "I do not know where the transaction is."
+  },
+  {
+   "id": "t131",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": null,
+   "text": "How long will it take for my top up to work? It's still pending"
+  },
+  {
+   "id": "t132",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "There is an unexplained $1 charge on my statement, can you please explain this to me?"
+  },
+  {
+   "id": "t133",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "Is my card lost? I am still waiting for it to be delivered."
+  },
+  {
+   "id": "t134",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "I was spending cash with my card and got a fee."
+  },
+  {
+   "id": "t135",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "text": "I have been trying unsuccessfully to top-up my card.  Is the system down or not working properly?"
+  },
+  {
+   "id": "t136",
+   "label": "card_delivery_estimate",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "When should I expect my card to arrive?"
+  },
+  {
+   "id": "t137",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "Why is the transaction to my friend still pending?"
+  },
+  {
+   "id": "t138",
+   "label": "pending_transfer",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "My transfer hasn't appeared yet"
+  },
+  {
+   "id": "t139",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "Why hasn't the money transfer arrived yet?"
+  },
+  {
+   "id": "t140",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "What do I need to do to get my new card which I have requested 2 weeks ago?"
+  },
+  {
+   "id": "t141",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "my card payment has been declined, do you know why?"
+  },
+  {
+   "id": "t142",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": null,
+   "text": "I need help with understanding why my card is not working."
+  },
+  {
+   "id": "t143",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "Transfers may show up as pending for up to one business day while they are processed, and then they'll depart for the beneficiary accounts. Please confirm that you have correctly entered your account details. SEPA transfers typically take up to two working days, while SWIFT transfers can take up to five working days."
+  },
+  {
+   "id": "t144",
+   "label": "extra_charge_on_statement",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "Why was my account assessed a fee?"
+  },
+  {
+   "id": "t145",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "There is a pending payment on my account that is very strange. I don't remember making this and it won't go away. Can you help me figure this out?"
+  },
+  {
+   "id": "t146",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": null,
+   "text": "When will my top-up happen?"
+  },
+  {
+   "id": "t147",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "Will I have to wait much longer for my new card to arrive?"
+  },
+  {
+   "id": "t148",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "text": "Why did my credit card get declined for top up?"
+  },
+  {
+   "id": "t149",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "I saw a fee on my app from one of my payments and I wasn't sure where it came from. Is there a way you can tell me when there's an additional fee for my payments?"
+  },
+  {
+   "id": "t150",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": null,
+   "text": "Can you explain to me why a top-up would still be pending?"
+  },
+  {
+   "id": "t151",
+   "label": "card_not_working",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "Today I was out eating and my card was declined. Why's that?"
+  },
+  {
+   "id": "t152",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": null,
+   "text": "Do I have a say when it's delivered?"
+  },
+  {
+   "id": "t153",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "text": "I tried using my credit card with top up but it didn't work! I thought it was supposed to?"
+  },
+  {
+   "id": "t154",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "text": "I need assistance finding out why I am unable to top-up my card, it keeps getting refused.  It is extremely imperative I get this resolved quickly."
+  },
+  {
+   "id": "t155",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "Can you tell me why my card is not working? I keep trying to use it but it keeps rejecting my payment. I am being careful and entering the info correctly but it still happens."
+  },
+  {
+   "id": "t156",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "Can I track the card you sent to me?"
+  },
+  {
+   "id": "t157",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "I do not know why I was charged for the $1 transaction."
+  },
+  {
+   "id": "t158",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "€1 was in my statement as an extra fee."
+  },
+  {
+   "id": "t159",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "Why did I get charged a fee on my card?"
+  },
+  {
+   "id": "t160",
+   "label": "card_not_working",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "My card was declined at a restaurant today and I am not sure why."
+  },
+  {
+   "id": "t161",
+   "label": "top_up_failed",
+   "pred": "pending_top_up",
+   "confidence": null,
+   "text": "I'm not sure if my pop-up went through."
+  },
+  {
+   "id": "t162",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "I see I was charged $1 for a transaction."
+  },
+  {
+   "id": "t163",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "My account was charged a fee. When did you start charging extra for card payments?"
+  },
+  {
+   "id": "t164",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "Where did the money transfer go?"
+  },
+  {
+   "id": "t165",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": null,
+   "text": "Need help to get my card to work."
+  },
+  {
+   "id": "t166",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "Why is it taking so long for my pending transaction to post as cleared?"
+  },
+  {
+   "id": "t167",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "Why hasn't arrived yet a transaction I did to my friend?"
+  },
+  {
+   "id": "t168",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "There must have been a mistake, why was I charged an extra pound?"
+  },
+  {
+   "id": "t169",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "Hello, I went ahead and checked my account details to be sure, and they are definitely correct.  I've had a transfer pending for a while, and I can't understand why it hasn't gone through yet."
+  },
+  {
+   "id": "t170",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "text": "The top up failed"
+  },
+  {
+   "id": "t171",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": null,
+   "text": "Can I use app to reset PIN attempts?"
+  },
+  {
+   "id": "t172",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "There is a pending 1£ charge on my statement.  I haven't purchased anything for 1£.  Why is it on my statement?"
+  },
+  {
+   "id": "t173",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": null,
+   "text": "How long will my top-up be pending?"
+  },
+  {
+   "id": "t174",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "Why was I charged an extra fee when using the card?"
+  },
+  {
+   "id": "t175",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": null,
+   "text": "How long until my card will get here?"
+  },
+  {
+   "id": "t176",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "I bought something on line a and the seller hasn't received the money I sent could you please tell me how long an EU transfer takes?"
+  },
+  {
+   "id": "t177",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "i've waited 2 days for a transfer to reach a retailers account, am i going to have to wait longer."
+  },
+  {
+   "id": "t178",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "Why does is payment not going through? Did my account get frozen or some other issue I don't know about. What can I do to fix this problem?"
+  },
+  {
+   "id": "t179",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "I am angry that I got charged for using my card."
+  },
+  {
+   "id": "t180",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "Where did this extra €1 fee on my statement come from?"
+  },
+  {
+   "id": "t181",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "Why do I see an extra £1 charge on my statement?"
+  },
+  {
+   "id": "t182",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "Why have you declined my card payment?"
+  },
+  {
+   "id": "t183",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": null,
+   "text": "Why is there a $1 charge on my statement?"
+  },
+  {
+   "id": "t184",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "Please explain the extra fee when I paid with the card."
+  },
+  {
+   "id": "t185",
+   "label": "card_delivery_estimate",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "When will my card be delivered?"
+  },
+  {
+   "id": "t186",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": null,
+   "text": "I wasn't able to use my card today when I went out for lunch. Wondering why that is?"
+  },
+  {
+   "id": "t187",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "I've been waiting a while for my card, is there a way to know when it will arrive?"
+  },
+  {
+   "id": "t188",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": null,
+   "text": "My card stopped working after multiple transactions. Why?"
+  },
+  {
+   "id": "t189",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "How come I have pending transfers?"
+  },
+  {
+   "id": "t190",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "text": "My payment was declined"
+  },
+  {
+   "id": "t191",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "Why isn't the recipient seeing the transaction? I just sent the money."
+  },
+  {
+   "id": "t192",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "I have been charged a fee, I didn't know about this fee before! When do you charge extra for card payments?"
+  },
+  {
+   "id": "t193",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": null,
+   "text": "I need my card right away."
+  },
+  {
+   "id": "t194",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "text": "My card hasn't arrived."
+  },
+  {
+   "id": "t195",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "Why is a transfer I did recently still processing?"
+  },
+  {
+   "id": "t196",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": null,
+   "text": "How long will it take to have my card mailed to me?"
+  },
+  {
+   "id": "t197",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "Why are there fees for using a card?"
+  },
+  {
+   "id": "t198",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "text": "How much time do transfers typically take? I sent money to a friend who needs it urgently. It's been hours and has not gone through."
+  },
+  {
+   "id": "t199",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "text": "I didn't know I was going to get charged to use my card."
+  },
+  {
+   "id": "t200",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "text": "A transfer to my account shows as still pending and I wanted to know how long it is suppose to take to clear."
+  }
+ ]
+}

@@ -1,0 +1,1010 @@
+{
+ "version": "v001",
+ "T": 0.6,
+ "n": 200,
+ "tokens_in": 107579,
+ "cost_usd": 0.004518318,
+ "failed": 0,
+ "predictions": [
+  {
+   "id": "f001",
+   "pred": "card_arrival",
+   "confidence": 1.0
+  },
+  {
+   "id": "f002",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.97
+  },
+  {
+   "id": "f003",
+   "pred": "card_arrival",
+   "confidence": 1.0
+  },
+  {
+   "id": "f004",
+   "pred": "pending_top_up",
+   "confidence": 1.0
+  },
+  {
+   "id": "f005",
+   "pred": "top_up_failed",
+   "confidence": 0.99
+  },
+  {
+   "id": "f006",
+   "pred": "pending_transfer",
+   "confidence": 0.59
+  },
+  {
+   "id": "f007",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.96
+  },
+  {
+   "id": "f008",
+   "pred": "card_payment_fee_charged",
+   "confidence": 1.0
+  },
+  {
+   "id": "f009",
+   "pred": "card_payment_fee_charged",
+   "confidence": 1.0
+  },
+  {
+   "id": "f010",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.99
+  },
+  {
+   "id": "f011",
+   "pred": "extra_charge_on_statement",
+   "confidence": 1.0
+  },
+  {
+   "id": "f012",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.72
+  },
+  {
+   "id": "f013",
+   "pred": "top_up_failed",
+   "confidence": 0.99
+  },
+  {
+   "id": "f014",
+   "pred": "pending_transfer",
+   "confidence": 0.82
+  },
+  {
+   "id": "f015",
+   "pred": "declined_card_payment",
+   "confidence": 0.94
+  },
+  {
+   "id": "f016",
+   "pred": "card_arrival",
+   "confidence": 0.98
+  },
+  {
+   "id": "f017",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 0.9
+  },
+  {
+   "id": "f018",
+   "pred": "pending_top_up",
+   "confidence": 1.0
+  },
+  {
+   "id": "f019",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 1.0
+  },
+  {
+   "id": "f020",
+   "pred": "card_not_working",
+   "confidence": 0.99
+  },
+  {
+   "id": "f021",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.99
+  },
+  {
+   "id": "f022",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.96
+  },
+  {
+   "id": "f023",
+   "pred": "pending_transfer",
+   "confidence": 1.0
+  },
+  {
+   "id": "f024",
+   "pred": "card_not_working",
+   "confidence": 1.0
+  },
+  {
+   "id": "f025",
+   "pred": "top_up_failed",
+   "confidence": 0.53
+  },
+  {
+   "id": "f026",
+   "pred": "card_payment_fee_charged",
+   "confidence": 1.0
+  },
+  {
+   "id": "f027",
+   "pred": "pending_transfer",
+   "confidence": 1.0
+  },
+  {
+   "id": "f028",
+   "pred": "declined_card_payment",
+   "confidence": 0.54
+  },
+  {
+   "id": "f029",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 0.79
+  },
+  {
+   "id": "f030",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.94
+  },
+  {
+   "id": "f031",
+   "pred": "pending_top_up",
+   "confidence": 0.99
+  },
+  {
+   "id": "f032",
+   "pred": "declined_card_payment",
+   "confidence": 1.0
+  },
+  {
+   "id": "f033",
+   "pred": "pending_transfer",
+   "confidence": 1.0
+  },
+  {
+   "id": "f034",
+   "pred": "card_arrival",
+   "confidence": 0.97
+  },
+  {
+   "id": "f035",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 0.99
+  },
+  {
+   "id": "f036",
+   "pred": "card_not_working",
+   "confidence": 1.0
+  },
+  {
+   "id": "f037",
+   "pred": "card_arrival",
+   "confidence": 0.96
+  },
+  {
+   "id": "f038",
+   "pred": "declined_card_payment",
+   "confidence": 0.98
+  },
+  {
+   "id": "f039",
+   "pred": "card_not_working",
+   "confidence": 1.0
+  },
+  {
+   "id": "f040",
+   "pred": "pending_transfer",
+   "confidence": 1.0
+  },
+  {
+   "id": "f041",
+   "pred": "extra_charge_on_statement",
+   "confidence": 1.0
+  },
+  {
+   "id": "f042",
+   "pred": "card_arrival",
+   "confidence": 1.0
+  },
+  {
+   "id": "f043",
+   "pred": "card_arrival",
+   "confidence": 1.0
+  },
+  {
+   "id": "f044",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 1.0
+  },
+  {
+   "id": "f045",
+   "pred": "declined_card_payment",
+   "confidence": 0.99
+  },
+  {
+   "id": "f046",
+   "pred": "pending_transfer",
+   "confidence": 0.93
+  },
+  {
+   "id": "f047",
+   "pred": "declined_card_payment",
+   "confidence": 0.98
+  },
+  {
+   "id": "f048",
+   "pred": "top_up_failed",
+   "confidence": 1.0
+  },
+  {
+   "id": "f049",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.94
+  },
+  {
+   "id": "f050",
+   "pred": "pending_top_up",
+   "confidence": 1.0
+  },
+  {
+   "id": "f051",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 0.59
+  },
+  {
+   "id": "f052",
+   "pred": "card_arrival",
+   "confidence": 0.54
+  },
+  {
+   "id": "f053",
+   "pred": "card_arrival",
+   "confidence": 0.94
+  },
+  {
+   "id": "f054",
+   "pred": "pending_transfer",
+   "confidence": 0.96
+  },
+  {
+   "id": "f055",
+   "pred": "pending_transfer",
+   "confidence": 1.0
+  },
+  {
+   "id": "f056",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 0.87
+  },
+  {
+   "id": "f057",
+   "pred": "card_not_working",
+   "confidence": 1.0
+  },
+  {
+   "id": "f058",
+   "pred": "top_up_failed",
+   "confidence": 0.98
+  },
+  {
+   "id": "f059",
+   "pred": "card_not_working",
+   "confidence": 1.0
+  },
+  {
+   "id": "f060",
+   "pred": "declined_card_payment",
+   "confidence": 0.99
+  },
+  {
+   "id": "f061",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.99
+  },
+  {
+   "id": "f062",
+   "pred": "card_not_working",
+   "confidence": 0.68
+  },
+  {
+   "id": "f063",
+   "pred": "card_not_working",
+   "confidence": 0.93
+  },
+  {
+   "id": "f064",
+   "pred": "extra_charge_on_statement",
+   "confidence": 1.0
+  },
+  {
+   "id": "f065",
+   "pred": "pending_transfer",
+   "confidence": 1.0
+  },
+  {
+   "id": "f066",
+   "pred": "card_arrival",
+   "confidence": 1.0
+  },
+  {
+   "id": "f067",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.98
+  },
+  {
+   "id": "f068",
+   "pred": "top_up_failed",
+   "confidence": 1.0
+  },
+  {
+   "id": "f069",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 1.0
+  },
+  {
+   "id": "f070",
+   "pred": "pending_transfer",
+   "confidence": 0.97
+  },
+  {
+   "id": "f071",
+   "pred": "top_up_failed",
+   "confidence": 1.0
+  },
+  {
+   "id": "f072",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.64
+  },
+  {
+   "id": "f073",
+   "pred": "card_arrival",
+   "confidence": 1.0
+  },
+  {
+   "id": "f074",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.91
+  },
+  {
+   "id": "f075",
+   "pred": "pending_top_up",
+   "confidence": 1.0
+  },
+  {
+   "id": "f076",
+   "pred": "pending_transfer",
+   "confidence": 1.0
+  },
+  {
+   "id": "f077",
+   "pred": "declined_card_payment",
+   "confidence": 0.99
+  },
+  {
+   "id": "f078",
+   "pred": "extra_charge_on_statement",
+   "confidence": 1.0
+  },
+  {
+   "id": "f079",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 1.0
+  },
+  {
+   "id": "f080",
+   "pred": "declined_card_payment",
+   "confidence": 1.0
+  },
+  {
+   "id": "f081",
+   "pred": "card_not_working",
+   "confidence": 1.0
+  },
+  {
+   "id": "f082",
+   "pred": "card_arrival",
+   "confidence": 1.0
+  },
+  {
+   "id": "f083",
+   "pred": "top_up_failed",
+   "confidence": 1.0
+  },
+  {
+   "id": "f084",
+   "pred": "top_up_failed",
+   "confidence": 0.93
+  },
+  {
+   "id": "f085",
+   "pred": "card_arrival",
+   "confidence": 0.99
+  },
+  {
+   "id": "f086",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.98
+  },
+  {
+   "id": "f087",
+   "pred": "pending_top_up",
+   "confidence": 1.0
+  },
+  {
+   "id": "f088",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.98
+  },
+  {
+   "id": "f089",
+   "pred": "top_up_failed",
+   "confidence": 1.0
+  },
+  {
+   "id": "f090",
+   "pred": "top_up_failed",
+   "confidence": 1.0
+  },
+  {
+   "id": "f091",
+   "pred": "pending_top_up",
+   "confidence": 1.0
+  },
+  {
+   "id": "f092",
+   "pred": "card_payment_fee_charged",
+   "confidence": 1.0
+  },
+  {
+   "id": "f093",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 1.0
+  },
+  {
+   "id": "f094",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.61
+  },
+  {
+   "id": "f095",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.99
+  },
+  {
+   "id": "f096",
+   "pred": "extra_charge_on_statement",
+   "confidence": 1.0
+  },
+  {
+   "id": "f097",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.98
+  },
+  {
+   "id": "f098",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 1.0
+  },
+  {
+   "id": "f099",
+   "pred": "card_payment_fee_charged",
+   "confidence": 1.0
+  },
+  {
+   "id": "f100",
+   "pred": "pending_top_up",
+   "confidence": 1.0
+  },
+  {
+   "id": "f101",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.96
+  },
+  {
+   "id": "f102",
+   "pred": "card_payment_fee_charged",
+   "confidence": 1.0
+  },
+  {
+   "id": "f103",
+   "pred": "card_arrival",
+   "confidence": 1.0
+  },
+  {
+   "id": "f104",
+   "pred": "declined_card_payment",
+   "confidence": 0.97
+  },
+  {
+   "id": "f105",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.98
+  },
+  {
+   "id": "f106",
+   "pred": "pending_transfer",
+   "confidence": 1.0
+  },
+  {
+   "id": "f107",
+   "pred": "pending_top_up",
+   "confidence": 0.67
+  },
+  {
+   "id": "f108",
+   "pred": "card_arrival",
+   "confidence": 1.0
+  },
+  {
+   "id": "f109",
+   "pred": "declined_card_payment",
+   "confidence": 0.98
+  },
+  {
+   "id": "f110",
+   "pred": "extra_charge_on_statement",
+   "confidence": 1.0
+  },
+  {
+   "id": "f111",
+   "pred": "declined_card_payment",
+   "confidence": 0.84
+  },
+  {
+   "id": "f112",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 1.0
+  },
+  {
+   "id": "f113",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.97
+  },
+  {
+   "id": "f114",
+   "pred": "top_up_failed",
+   "confidence": 1.0
+  },
+  {
+   "id": "f115",
+   "pred": "card_delivery_estimate",
+   "confidence": 1.0
+  },
+  {
+   "id": "f116",
+   "pred": "pending_transfer",
+   "confidence": 1.0
+  },
+  {
+   "id": "f117",
+   "pred": "card_payment_fee_charged",
+   "confidence": 1.0
+  },
+  {
+   "id": "f118",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 0.84
+  },
+  {
+   "id": "f119",
+   "pred": "top_up_failed",
+   "confidence": 0.86
+  },
+  {
+   "id": "f120",
+   "pred": "pending_top_up",
+   "confidence": 1.0
+  },
+  {
+   "id": "f121",
+   "pred": "card_not_working",
+   "confidence": 1.0
+  },
+  {
+   "id": "f122",
+   "pred": "pending_transfer",
+   "confidence": 0.82
+  },
+  {
+   "id": "f123",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.53
+  },
+  {
+   "id": "f124",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 0.81
+  },
+  {
+   "id": "f125",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.93
+  },
+  {
+   "id": "f126",
+   "pred": "extra_charge_on_statement",
+   "confidence": 1.0
+  },
+  {
+   "id": "f127",
+   "pred": "pending_top_up",
+   "confidence": 0.72
+  },
+  {
+   "id": "f128",
+   "pred": "declined_card_payment",
+   "confidence": 0.97
+  },
+  {
+   "id": "f129",
+   "pred": "top_up_failed",
+   "confidence": 1.0
+  },
+  {
+   "id": "f130",
+   "pred": "extra_charge_on_statement",
+   "confidence": 1.0
+  },
+  {
+   "id": "f131",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.71
+  },
+  {
+   "id": "f132",
+   "pred": "pending_transfer",
+   "confidence": 0.53
+  },
+  {
+   "id": "f133",
+   "pred": "card_not_working",
+   "confidence": 1.0
+  },
+  {
+   "id": "f134",
+   "pred": "card_not_working",
+   "confidence": 0.94
+  },
+  {
+   "id": "f135",
+   "pred": "pending_transfer",
+   "confidence": 0.8
+  },
+  {
+   "id": "f136",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.61
+  },
+  {
+   "id": "f137",
+   "pred": "pending_top_up",
+   "confidence": 1.0
+  },
+  {
+   "id": "f138",
+   "pred": "top_up_failed",
+   "confidence": 1.0
+  },
+  {
+   "id": "f139",
+   "pred": "card_arrival",
+   "confidence": 1.0
+  },
+  {
+   "id": "f140",
+   "pred": "pending_transfer",
+   "confidence": 0.5
+  },
+  {
+   "id": "f141",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.47
+  },
+  {
+   "id": "f142",
+   "pred": "top_up_failed",
+   "confidence": 1.0
+  },
+  {
+   "id": "f143",
+   "pred": "top_up_failed",
+   "confidence": 1.0
+  },
+  {
+   "id": "f144",
+   "pred": "card_arrival",
+   "confidence": 0.97
+  },
+  {
+   "id": "f145",
+   "pred": "extra_charge_on_statement",
+   "confidence": 1.0
+  },
+  {
+   "id": "f146",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.77
+  },
+  {
+   "id": "f147",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.98
+  },
+  {
+   "id": "f148",
+   "pred": "declined_card_payment",
+   "confidence": 1.0
+  },
+  {
+   "id": "f149",
+   "pred": "card_arrival",
+   "confidence": 1.0
+  },
+  {
+   "id": "f150",
+   "pred": "pending_top_up",
+   "confidence": 1.0
+  },
+  {
+   "id": "f151",
+   "pred": "top_up_failed",
+   "confidence": 1.0
+  },
+  {
+   "id": "f152",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 1.0
+  },
+  {
+   "id": "f153",
+   "pred": "card_not_working",
+   "confidence": 0.93
+  },
+  {
+   "id": "f154",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 0.61
+  },
+  {
+   "id": "f155",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.98
+  },
+  {
+   "id": "f156",
+   "pred": "card_payment_fee_charged",
+   "confidence": 1.0
+  },
+  {
+   "id": "f157",
+   "pred": "card_arrival",
+   "confidence": 0.98
+  },
+  {
+   "id": "f158",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.97
+  },
+  {
+   "id": "f159",
+   "pred": "card_delivery_estimate",
+   "confidence": 1.0
+  },
+  {
+   "id": "f160",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.84
+  },
+  {
+   "id": "f161",
+   "pred": "pending_transfer",
+   "confidence": 1.0
+  },
+  {
+   "id": "f162",
+   "pred": "card_arrival",
+   "confidence": 0.53
+  },
+  {
+   "id": "f163",
+   "pred": "card_delivery_estimate",
+   "confidence": 1.0
+  },
+  {
+   "id": "f164",
+   "pred": "pending_top_up",
+   "confidence": 1.0
+  },
+  {
+   "id": "f165",
+   "pred": "pending_transfer",
+   "confidence": 1.0
+  },
+  {
+   "id": "f166",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.34
+  },
+  {
+   "id": "f167",
+   "pred": "card_payment_fee_charged",
+   "confidence": 1.0
+  },
+  {
+   "id": "f168",
+   "pred": "extra_charge_on_statement",
+   "confidence": 1.0
+  },
+  {
+   "id": "f169",
+   "pred": "pending_transfer",
+   "confidence": 0.46
+  },
+  {
+   "id": "f170",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.86
+  },
+  {
+   "id": "f171",
+   "pred": "declined_card_payment",
+   "confidence": 0.99
+  },
+  {
+   "id": "f172",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 1.0
+  },
+  {
+   "id": "f173",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.88
+  },
+  {
+   "id": "f174",
+   "pred": "declined_card_payment",
+   "confidence": 1.0
+  },
+  {
+   "id": "f175",
+   "pred": "pending_transfer",
+   "confidence": 1.0
+  },
+  {
+   "id": "f176",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 1.0
+  },
+  {
+   "id": "f177",
+   "pred": "card_payment_fee_charged",
+   "confidence": 1.0
+  },
+  {
+   "id": "f178",
+   "pred": "card_arrival",
+   "confidence": 1.0
+  },
+  {
+   "id": "f179",
+   "pred": "card_not_working",
+   "confidence": 0.94
+  },
+  {
+   "id": "f180",
+   "pred": "card_payment_fee_charged",
+   "confidence": 1.0
+  },
+  {
+   "id": "f181",
+   "pred": "top_up_failed",
+   "confidence": 1.0
+  },
+  {
+   "id": "f182",
+   "pred": "pending_top_up",
+   "confidence": 0.64
+  },
+  {
+   "id": "f183",
+   "pred": "declined_card_payment",
+   "confidence": 0.84
+  },
+  {
+   "id": "f184",
+   "pred": "top_up_failed",
+   "confidence": 0.98
+  },
+  {
+   "id": "f185",
+   "pred": "top_up_failed",
+   "confidence": 0.91
+  },
+  {
+   "id": "f186",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.99
+  },
+  {
+   "id": "f187",
+   "pred": "pending_transfer",
+   "confidence": 0.97
+  },
+  {
+   "id": "f188",
+   "pred": "pending_top_up",
+   "confidence": 1.0
+  },
+  {
+   "id": "f189",
+   "pred": "pending_transfer",
+   "confidence": 1.0
+  },
+  {
+   "id": "f190",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 1.0
+  },
+  {
+   "id": "f191",
+   "pred": "declined_card_payment",
+   "confidence": 0.99
+  },
+  {
+   "id": "f192",
+   "pred": "card_arrival",
+   "confidence": 0.97
+  },
+  {
+   "id": "f193",
+   "pred": "card_not_working",
+   "confidence": 1.0
+  },
+  {
+   "id": "f194",
+   "pred": "pending_top_up",
+   "confidence": 1.0
+  },
+  {
+   "id": "f195",
+   "pred": "card_payment_fee_charged",
+   "confidence": 1.0
+  },
+  {
+   "id": "f196",
+   "pred": "card_not_working",
+   "confidence": 0.94
+  },
+  {
+   "id": "f197",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.99
+  },
+  {
+   "id": "f198",
+   "pred": "pending_transfer",
+   "confidence": 1.0
+  },
+  {
+   "id": "f199",
+   "pred": "declined_card_payment",
+   "confidence": 0.71
+  },
+  {
+   "id": "f200",
+   "pred": "pending_transfer",
+   "confidence": 1.0
+  }
+ ]
+}

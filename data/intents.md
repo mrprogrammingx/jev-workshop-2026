@@ -1,0 +1,16 @@
+# Intents
+
+Use the label strings exactly as written below in your submission.
+
+| Label | Description |
+|---|---|
+| `card_arrival` | The customer is waiting for a card that has not arrived yet. |
+| `card_delivery_estimate` | The customer asks how long card delivery takes. |
+| `card_not_working` | The customer's card does not work. |
+| `declined_card_payment` | A card payment was declined. |
+| `pending_transfer` | A transfer is shown as pending. |
+| `transfer_not_received_by_recipient` | The recipient has not received a transfer. |
+| `pending_top_up` | A top-up is shown as pending. |
+| `top_up_failed` | A top-up did not work. |
+| `card_payment_fee_charged` | The customer was charged a fee for a card payment. |
+| `extra_charge_on_statement` | The customer sees an extra charge on the statement. |

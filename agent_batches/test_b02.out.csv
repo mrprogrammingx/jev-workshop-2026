@@ -1,0 +1,12 @@
+v005,transfer_not_received_by_recipient
+v032,card_delivery_estimate
+v035,card_delivery_estimate
+v038,card_delivery_estimate
+v085,card_payment_fee_charged
+v110,card_arrival
+v119,card_arrival
+v136,card_delivery_estimate
+v149,card_arrival
+v152,card_delivery_estimate
+v170,declined_card_payment
+v180,card_delivery_estimate

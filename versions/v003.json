@@ -1,0 +1,23 @@
+{
+ "id": "v003",
+ "parent": "v001",
+ "engine": "jev",
+ "route": "typesafe",
+ "model": "jev-1.14.0",
+ "comment": "Round 2 (parent v001, v002 reverted). Targets pending_transfer <-> transfer_not_received_by_recipient (10-11 train errors). Pending = the transfer's status/processing time in the customer's own account; not received = a named recipient says the money has not arrived.",
+ "state_template": "Message from a customer to a bank's support chat:\n{text}",
+ "instructions": "What does the customer want help with?",
+ "options": {
+  "card_arrival": "The customer is waiting for a card that has not arrived yet.",
+  "card_delivery_estimate": "The customer asks how long card delivery takes.",
+  "card_not_working": "The customer's card does not work.",
+  "declined_card_payment": "A card payment was declined.",
+  "pending_transfer": "A transfer the customer made still shows as pending or processing; they ask why it is pending or how long transfers, such as EU or international ones, take to clear.",
+  "transfer_not_received_by_recipient": "The customer sent money to a person, such as a friend, family member or landlord, who says it has not arrived; they ask where the money is or why the recipient cannot see it.",
+  "pending_top_up": "A top-up is shown as pending.",
+  "top_up_failed": "A top-up did not work.",
+  "card_payment_fee_charged": "The customer was charged a fee for a card payment.",
+  "extra_charge_on_statement": "The customer sees an extra charge on the statement."
+ },
+ "final": false
+}

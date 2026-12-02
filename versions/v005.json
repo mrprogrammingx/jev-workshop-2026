@@ -1,0 +1,23 @@
+{
+ "id": "v005",
+ "parent": "v004",
+ "engine": "jev",
+ "route": "typesafe",
+ "model": "jev-1.14.0",
+ "comment": "Round 4 (parent v004). Targets pending_transfer <-> transfer_not_received_by_recipient (10 train errors). Signs: pending = a transfer still processing, e.g. paying a seller or an EU/international transfer and asking how long it takes; not received = money sent to a friend or other person who is waiting for it, even when it shows pending.",
+ "state_template": "Message from a customer to a bank's support chat:\n{text}",
+ "instructions": "What does the customer want help with?",
+ "options": {
+  "card_arrival": "The customer is waiting for their new card: asks when their new card will arrive, where it is, how to track it, or says it has not come yet.",
+  "card_delivery_estimate": "The customer asks how long card delivery takes or when to expect a card, including delivery to their country, picking a delivery date, or getting it sent faster.",
+  "card_not_working": "The customer's card does not work.",
+  "declined_card_payment": "A card payment was declined.",
+  "pending_transfer": "A transfer is still processing or shows as pending, for example a payment to a seller or an EU or international transfer; the customer asks why or how long transfers take to clear.",
+  "transfer_not_received_by_recipient": "The customer sent money to a friend or another person who is waiting for it and has not received it yet, even if the transfer shows as pending.",
+  "pending_top_up": "A top-up is shown as pending.",
+  "top_up_failed": "A top-up did not work.",
+  "card_payment_fee_charged": "The customer was charged a fee for a card payment.",
+  "extra_charge_on_statement": "The customer sees an extra charge on the statement."
+ },
+ "final": false
+}

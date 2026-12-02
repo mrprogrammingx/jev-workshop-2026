@@ -1,0 +1,287 @@
+[
+ {
+  "labelset": "base-opus",
+  "signal": "margin",
+  "thr": 0.1,
+  "n_deferred": 10,
+  "deferred": 0.05,
+  "accuracy": 0.835,
+  "macro_f1": 0.8308034265504365,
+  "agent_cost_usd_est": 0.0028409999999999998,
+  "tokens_in_est": 408,
+  "tokens_out_est": 60,
+  "cost_usd": 0.007362174,
+  "cost_per_1000": 0.03681087,
+  "agent_model": "claude-opus-5-5",
+  "agent_prices": {
+   "input_per_1m": 4.0,
+   "output_per_1m": 20.0
+  }
+ },
+ {
+  "labelset": "base-opus",
+  "signal": "margin",
+  "thr": 0.15,
+  "n_deferred": 12,
+  "deferred": 0.06,
+  "accuracy": 0.835,
+  "macro_f1": 0.8308034265504365,
+  "agent_cost_usd_est": 0.00334,
+  "tokens_in_est": 458,
+  "tokens_out_est": 76,
+  "cost_usd": 0.007861174,
+  "cost_per_1000": 0.03930587000000001,
+  "agent_model": "claude-opus-5-5",
+  "agent_prices": {
+   "input_per_1m": 4.0,
+   "output_per_1m": 20.0
+  }
+ },
+ {
+  "labelset": "base-opus",
+  "signal": "margin",
+  "thr": 0.2,
+  "n_deferred": 12,
+  "deferred": 0.06,
+  "accuracy": 0.835,
+  "macro_f1": 0.8308034265504365,
+  "agent_cost_usd_est": 0.00334,
+  "tokens_in_est": 458,
+  "tokens_out_est": 76,
+  "cost_usd": 0.007861174,
+  "cost_per_1000": 0.03930587000000001,
+  "agent_model": "claude-opus-5-5",
+  "agent_prices": {
+   "input_per_1m": 4.0,
+   "output_per_1m": 20.0
+  }
+ },
+ {
+  "labelset": "base-opus",
+  "signal": "margin",
+  "thr": 0.25,
+  "n_deferred": 17,
+  "deferred": 0.085,
+  "accuracy": 0.85,
+  "macro_f1": 0.8480908700457734,
+  "agent_cost_usd_est": 0.004307,
+  "tokens_in_est": 568,
+  "tokens_out_est": 102,
+  "cost_usd": 0.008828174000000001,
+  "cost_per_1000": 0.044140870000000006,
+  "agent_model": "claude-opus-5-5",
+  "agent_prices": {
+   "input_per_1m": 4.0,
+   "output_per_1m": 20.0
+  }
+ },
+ {
+  "labelset": "base-opus",
+  "signal": "margin",
+  "thr": 0.3,
+  "n_deferred": 19,
+  "deferred": 0.095,
+  "accuracy": 0.85,
+  "macro_f1": 0.8480908700457734,
+  "agent_cost_usd_est": 0.004749,
+  "tokens_in_est": 626,
+  "tokens_out_est": 112,
+  "cost_usd": 0.009270173999999999,
+  "cost_per_1000": 0.046350869999999995,
+  "agent_model": "claude-opus-5-5",
+  "agent_prices": {
+   "input_per_1m": 4.0,
+   "output_per_1m": 20.0
+  }
+ },
+ {
+  "labelset": "base-opus",
+  "signal": "margin",
+  "thr": 0.35,
+  "n_deferred": 20,
+  "deferred": 0.1,
+  "accuracy": 0.85,
+  "macro_f1": 0.8480908700457734,
+  "agent_cost_usd_est": 0.004912,
+  "tokens_in_est": 639,
+  "tokens_out_est": 118,
+  "cost_usd": 0.009433173999999999,
+  "cost_per_1000": 0.04716586999999999,
+  "agent_model": "claude-opus-5-5",
+  "agent_prices": {
+   "input_per_1m": 4.0,
+   "output_per_1m": 20.0
+  }
+ },
+ {
+  "labelset": "base-opus",
+  "signal": "margin",
+  "thr": 0.4,
+  "n_deferred": 24,
+  "deferred": 0.12,
+  "accuracy": 0.855,
+  "macro_f1": 0.8535578813979147,
+  "agent_cost_usd_est": 0.005638000000000001,
+  "tokens_in_est": 702,
+  "tokens_out_est": 142,
+  "cost_usd": 0.010159174,
+  "cost_per_1000": 0.05079587,
+  "agent_model": "claude-opus-5-5",
+  "agent_prices": {
+   "input_per_1m": 4.0,
+   "output_per_1m": 20.0
+  }
+ },
+ {
+  "labelset": "base-opus",
+  "signal": "margin",
+  "thr": 0.45,
+  "n_deferred": 24,
+  "deferred": 0.12,
+  "accuracy": 0.855,
+  "macro_f1": 0.8535578813979147,
+  "agent_cost_usd_est": 0.005638000000000001,
+  "tokens_in_est": 702,
+  "tokens_out_est": 142,
+  "cost_usd": 0.010159174,
+  "cost_per_1000": 0.05079587,
+  "agent_model": "claude-opus-5-5",
+  "agent_prices": {
+   "input_per_1m": 4.0,
+   "output_per_1m": 20.0
+  }
+ },
+ {
+  "labelset": "base-opus",
+  "signal": "margin",
+  "thr": 0.5,
+  "n_deferred": 28,
+  "deferred": 0.14,
+  "accuracy": 0.85,
+  "macro_f1": 0.8484725521662438,
+  "agent_cost_usd_est": 0.006449,
+  "tokens_in_est": 756,
+  "tokens_out_est": 171,
+  "cost_usd": 0.010970174,
+  "cost_per_1000": 0.054850869999999996,
+  "agent_model": "claude-opus-5-5",
+  "agent_prices": {
+   "input_per_1m": 4.0,
+   "output_per_1m": 20.0
+  }
+ },
+ {
+  "labelset": "base-opus",
+  "signal": "margin",
+  "thr": 0.55,
+  "n_deferred": 31,
+  "deferred": 0.155,
+  "accuracy": 0.845,
+  "macro_f1": 0.8424604087362978,
+  "agent_cost_usd_est": 0.0070869999999999995,
+  "tokens_in_est": 804,
+  "tokens_out_est": 194,
+  "cost_usd": 0.011608173999999999,
+  "cost_per_1000": 0.058040869999999994,
+  "agent_model": "claude-opus-5-5",
+  "agent_prices": {
+   "input_per_1m": 4.0,
+   "output_per_1m": 20.0
+  }
+ },
+ {
+  "labelset": "base-opus",
+  "signal": "margin",
+  "thr": 0.6,
+  "n_deferred": 32,
+  "deferred": 0.16,
+  "accuracy": 0.845,
+  "macro_f1": 0.8424604087362978,
+  "agent_cost_usd_est": 0.007271,
+  "tokens_in_est": 815,
+  "tokens_out_est": 200,
+  "cost_usd": 0.011792173999999999,
+  "cost_per_1000": 0.05896087,
+  "agent_model": "claude-opus-5-5",
+  "agent_prices": {
+   "input_per_1m": 4.0,
+   "output_per_1m": 20.0
+  }
+ },
+ {
+  "labelset": "base-opus",
+  "signal": "margin",
+  "thr": 0.65,
+  "n_deferred": 37,
+  "deferred": 0.185,
+  "accuracy": 0.845,
+  "macro_f1": 0.8402385629770668,
+  "agent_cost_usd_est": 0.008376999999999999,
+  "tokens_in_est": 908,
+  "tokens_out_est": 237,
+  "cost_usd": 0.012898173999999998,
+  "cost_per_1000": 0.06449086999999999,
+  "agent_model": "claude-opus-5-5",
+  "agent_prices": {
+   "input_per_1m": 4.0,
+   "output_per_1m": 20.0
+  }
+ },
+ {
+  "labelset": "base-opus",
+  "signal": "margin",
+  "thr": 0.7,
+  "n_deferred": 38,
+  "deferred": 0.19,
+  "accuracy": 0.845,
+  "macro_f1": 0.8402385629770668,
+  "agent_cost_usd_est": 0.008562,
+  "tokens_in_est": 929,
+  "tokens_out_est": 242,
+  "cost_usd": 0.013083174,
+  "cost_per_1000": 0.06541587,
+  "agent_model": "claude-opus-5-5",
+  "agent_prices": {
+   "input_per_1m": 4.0,
+   "output_per_1m": 20.0
+  }
+ },
+ {
+  "labelset": "base-opus",
+  "signal": "margin",
+  "thr": 0.75,
+  "n_deferred": 44,
+  "deferred": 0.22,
+  "accuracy": 0.85,
+  "macro_f1": 0.844875550880323,
+  "agent_cost_usd_est": 0.009801,
+  "tokens_in_est": 1049,
+  "tokens_out_est": 280,
+  "cost_usd": 0.014322174,
+  "cost_per_1000": 0.07161087,
+  "agent_model": "claude-opus-5-5",
+  "agent_prices": {
+   "input_per_1m": 4.0,
+   "output_per_1m": 20.0
+  }
+ },
+ {
+  "labelset": "base-opus",
+  "signal": "margin",
+  "thr": 0.8,
+  "n_deferred": 52,
+  "deferred": 0.26,
+  "accuracy": 0.855,
+  "macro_f1": 0.8503108563156283,
+  "agent_cost_usd_est": 0.012575,
+  "tokens_in_est": 1470,
+  "tokens_out_est": 335,
+  "cost_usd": 0.017096174,
+  "cost_per_1000": 0.08548087,
+  "agent_model": "claude-opus-5-5",
+  "agent_prices": {
+   "input_per_1m": 4.0,
+   "output_per_1m": 20.0
+  }
+ }
+]

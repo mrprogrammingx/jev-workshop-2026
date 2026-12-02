@@ -1,0 +1,30 @@
+You are labelling customer messages sent to a bank's support chat. Do not open, read or search any file, and do not use any tool: everything you need is below.
+
+Give each message exactly one of these 10 intent labels (use the label string exactly):
+card_arrival: The customer is waiting for a card that has not arrived yet.
+card_delivery_estimate: The customer asks how long card delivery takes.
+card_not_working: The customer's card does not work.
+declined_card_payment: A card payment was declined.
+pending_transfer: A transfer is shown as pending.
+transfer_not_received_by_recipient: The recipient has not received a transfer.
+pending_top_up: A top-up is shown as pending.
+top_up_failed: A top-up did not work.
+card_payment_fee_charged: The customer was charged a fee for a card payment.
+extra_charge_on_statement: The customer sees an extra charge on the statement.
+
+Messages (CSV with id,text):
+id,text
+f006,How long will it take to receive my money from my transfer transaction?
+f025,Says that my top-up is incomplete?
+f028,I tried to purchase airline tickets online this morning and my card information isn't working. Is there something going on with my account?
+f051,How long do transfers typically take? Is there a way of speeding the process up? My friend needs the money I sent her desperately.
+f052,i need to add express delivery if that's an option
+f123,Can I have my card delivered on Tuesday?
+f132,"how long does it take to transfer money, my retailer is waiting"
+f140,I need some help figuring out what this strange payment is on my account. It's stays pending and won't go away.
+f141,There was an extra charge when I used my card
+f162,can you express my card to me?
+f166,WHAT IS THE REASON FOR THAT
+f169,How long will it take for my money to be deposited?
+
+Reply with ONLY CSV lines in the form id,label for every message above, one per line, no header and no other text.

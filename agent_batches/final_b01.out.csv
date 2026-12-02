@@ -1,0 +1,12 @@
+f006,transfer_not_received_by_recipient
+f025,pending_top_up
+f028,card_not_working
+f051,transfer_not_received_by_recipient
+f052,card_delivery_estimate
+f123,card_delivery_estimate
+f132,transfer_not_received_by_recipient
+f140,pending_transfer
+f141,card_payment_fee_charged
+f162,card_delivery_estimate
+f166,extra_charge_on_statement
+f169,pending_transfer

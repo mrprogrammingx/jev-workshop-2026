@@ -1,0 +1,23 @@
+{
+ "id": "v002",
+ "parent": "v001",
+ "engine": "jev",
+ "route": "typesafe",
+ "model": "jev-1.14.0",
+ "comment": "Round 1. Targets card_arrival <-> card_delivery_estimate (10 train errors). Arrival = a card already ordered, the customer is waiting/tracking it; delivery estimate = general question about shipping time, speed, date or country.",
+ "state_template": "Message from a customer to a bank's support chat:\n{text}",
+ "instructions": "What does the customer want help with?",
+ "options": {
+  "card_arrival": "The customer already ordered or was sent a card and is waiting for it: asks where their new card is, how much longer it will take, how to track it, or says it has not come.",
+  "card_delivery_estimate": "A general question about card shipping: how long delivery usually takes, when cards are shipped, delivery to a country, choosing a delivery date, or getting the card faster.",
+  "card_not_working": "The customer's card does not work.",
+  "declined_card_payment": "A card payment was declined.",
+  "pending_transfer": "A transfer is shown as pending.",
+  "transfer_not_received_by_recipient": "The recipient has not received a transfer.",
+  "pending_top_up": "A top-up is shown as pending.",
+  "top_up_failed": "A top-up did not work.",
+  "card_payment_fee_charged": "The customer was charged a fee for a card payment.",
+  "extra_charge_on_statement": "The customer sees an extra charge on the statement."
+ },
+ "final": false
+}

@@ -1,0 +1,1768 @@
+{
+ "id": "r0029",
+ "version": "cascade:base3-sonnet:conf",
+ "split": "train",
+ "comment": "round 4 train: fresh Sonnet subagent, effort high set explicitly, conf<0.60",
+ "created_at": "2026-12-02T20:45:40+04:00",
+ "n": 200,
+ "failed": 0,
+ "accuracy": 0.815,
+ "macro_f1": 0.8130992618492618,
+ "tokens_in": 108284,
+ "tokens_out": 116,
+ "cost_usd": 0.0069506740000000004,
+ "cost_per_1000": 0.034753370000000006,
+ "confusion": {
+  "card_arrival": {
+   "card_arrival": 17,
+   "card_delivery_estimate": 4
+  },
+  "card_delivery_estimate": {
+   "card_delivery_estimate": 13,
+   "card_arrival": 2
+  },
+  "card_not_working": {
+   "card_not_working": 12,
+   "pending_transfer": 1,
+   "declined_card_payment": 2
+  },
+  "declined_card_payment": {
+   "declined_card_payment": 16,
+   "card_not_working": 4
+  },
+  "pending_transfer": {
+   "pending_transfer": 15,
+   "transfer_not_received_by_recipient": 5
+  },
+  "transfer_not_received_by_recipient": {
+   "transfer_not_received_by_recipient": 16,
+   "pending_transfer": 7
+  },
+  "pending_top_up": {
+   "pending_top_up": 15,
+   "top_up_failed": 4,
+   "card_not_working": 1
+  },
+  "top_up_failed": {
+   "top_up_failed": 17,
+   "declined_card_payment": 1,
+   "pending_top_up": 1
+  },
+  "card_payment_fee_charged": {
+   "card_payment_fee_charged": 22,
+   "extra_charge_on_statement": 3
+  },
+  "extra_charge_on_statement": {
+   "extra_charge_on_statement": 20,
+   "pending_transfer": 1,
+   "card_payment_fee_charged": 1
+  }
+ },
+ "top_pairs": [
+  {
+   "true": "transfer_not_received_by_recipient",
+   "pred": "pending_transfer",
+   "count": 7
+  },
+  {
+   "true": "pending_transfer",
+   "pred": "transfer_not_received_by_recipient",
+   "count": 5
+  },
+  {
+   "true": "card_arrival",
+   "pred": "card_delivery_estimate",
+   "count": 4
+  },
+  {
+   "true": "declined_card_payment",
+   "pred": "card_not_working",
+   "count": 4
+  },
+  {
+   "true": "pending_top_up",
+   "pred": "top_up_failed",
+   "count": 4
+  }
+ ],
+ "per_intent": {
+  "card_arrival": {
+   "support": 21,
+   "precision": 0.8947368421052632,
+   "recall": 0.8095238095238095,
+   "f1": 0.8500000000000001
+  },
+  "card_delivery_estimate": {
+   "support": 15,
+   "precision": 0.7647058823529411,
+   "recall": 0.8666666666666667,
+   "f1": 0.8125
+  },
+  "card_not_working": {
+   "support": 15,
+   "precision": 0.7058823529411765,
+   "recall": 0.8,
+   "f1": 0.7500000000000001
+  },
+  "declined_card_payment": {
+   "support": 20,
+   "precision": 0.8421052631578947,
+   "recall": 0.8,
+   "f1": 0.8205128205128205
+  },
+  "pending_transfer": {
+   "support": 20,
+   "precision": 0.625,
+   "recall": 0.75,
+   "f1": 0.6818181818181818
+  },
+  "transfer_not_received_by_recipient": {
+   "support": 23,
+   "precision": 0.7619047619047619,
+   "recall": 0.6956521739130435,
+   "f1": 0.7272727272727272
+  },
+  "pending_top_up": {
+   "support": 20,
+   "precision": 0.9375,
+   "recall": 0.75,
+   "f1": 0.8333333333333334
+  },
+  "top_up_failed": {
+   "support": 19,
+   "precision": 0.8095238095238095,
+   "recall": 0.8947368421052632,
+   "f1": 0.8500000000000001
+  },
+  "card_payment_fee_charged": {
+   "support": 25,
+   "precision": 0.9565217391304348,
+   "recall": 0.88,
+   "f1": 0.9166666666666666
+  },
+  "extra_charge_on_statement": {
+   "support": 22,
+   "precision": 0.8695652173913043,
+   "recall": 0.9090909090909091,
+   "f1": 0.888888888888889
+  }
+ },
+ "engine": "cascade",
+ "model": "jev-1.14.0 + blind agent (claude-sonnet-5-5)",
+ "jev_run": "r0002",
+ "decision_version": "v001",
+ "labelset": "base3-sonnet",
+ "signal": "conf",
+ "T": 0.6,
+ "n_deferred": 20,
+ "cost_is_estimate": true,
+ "jev_cost_usd": 0.004521174,
+ "agent_cost_usd_est": 0.0024295000000000002,
+ "agent_model": "claude-sonnet-5-5",
+ "agent_prices": {
+  "input_per_1m": 2.0,
+  "output_per_1m": 10.0
+ },
+ "predictions": [
+  {
+   "id": "t001",
+   "text": "My credit card was just denied for top up! Can you tell me why this happened and what's going on?",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": 0.96,
+   "source": "jev"
+  },
+  {
+   "id": "t002",
+   "text": "How long should I wait for the card to arrive?",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.92,
+   "source": "jev"
+  },
+  {
+   "id": "t003",
+   "text": "I need to find out where the card is that I ordered.",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": 0.99,
+   "source": "jev"
+  },
+  {
+   "id": "t004",
+   "text": "There was an extra fee when I paid with the card.",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t005",
+   "text": "My credit card was declined for top-up. Can you see if there is enough funds in my account?",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": 0.93,
+   "source": "jev"
+  },
+  {
+   "id": "t006",
+   "text": "If I ordered my new card last week, how much longer should I wait to receive it?",
+   "label": "card_arrival",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.88,
+   "source": "jev"
+  },
+  {
+   "id": "t007",
+   "text": "Why isn't the transfer I made to a friend showing?",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 0.71,
+   "source": "jev"
+  },
+  {
+   "id": "t008",
+   "text": "I sent money and the recipient has not received their money after two weeks.",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t009",
+   "text": "I just made a top-up but it shows as pending! I use your service all the time and have never had a problem before. Why does it keep showing up as pending?",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t010",
+   "text": "I was overcharged an additional pound.",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.97,
+   "source": "jev"
+  },
+  {
+   "id": "t011",
+   "text": "How long is a transfer in the pending status?",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t012",
+   "text": "I had a problem with my card payment, can you help?",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": 0.64,
+   "source": "jev"
+  },
+  {
+   "id": "t013",
+   "text": "I completed a transfer within the UK two days ago, but it is still not showing received.  I have verified the account number is correct already.  Is there anything else I need to do or is there a problem?",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 0.97,
+   "source": "jev"
+  },
+  {
+   "id": "t014",
+   "text": "I bought something online a couple days ago, sent the money immediately online but the seller says it's still not there yet. How long do EU transfers actually take?",
+   "label": "pending_transfer",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 0.99,
+   "source": "jev"
+  },
+  {
+   "id": "t015",
+   "text": "Why doesn't the person I sent money to see that transfer yet?",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t016",
+   "text": "My transfer is still pending, why?",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t017",
+   "text": "Why does it show that my transfer is still pending?",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t018",
+   "text": "Why didn't my card payment work?",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": 0.97,
+   "source": "jev"
+  },
+  {
+   "id": "t019",
+   "text": "My transaction has not been received. When are you going to process it?",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 0.8,
+   "source": "jev"
+  },
+  {
+   "id": "t020",
+   "text": "Hello, there seems to be a billing mistake associated with my account.  My app was charged $1 more than it should have.  Could you please explain why this may have happened?",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t021",
+   "text": "Why was I charged an additional fee when paying with card?",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t022",
+   "text": "What is the status of my card's delivery?",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": 0.92,
+   "source": "jev"
+  },
+  {
+   "id": "t023",
+   "text": "How can I tell if there will be a fee added to my payment or not?",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.88,
+   "source": "jev"
+  },
+  {
+   "id": "t024",
+   "text": "Can you tell me why I haven't received my new card yet?",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t025",
+   "text": "I added funds to my account but the app didn't process it.",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": 0.99,
+   "source": "jev"
+  },
+  {
+   "id": "t026",
+   "text": "I don't understand why I was charged an additional fee for this service. Can you clarify?",
+   "label": "card_payment_fee_charged",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.96,
+   "source": "jev"
+  },
+  {
+   "id": "t027",
+   "text": "Why is this fee being charged to me after using my card?",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.99,
+   "source": "jev"
+  },
+  {
+   "id": "t028",
+   "text": "Why do some of my payments have fees?  I don't understand.",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.84,
+   "source": "jev"
+  },
+  {
+   "id": "t029",
+   "text": "Is there a problem with the top up system? My transaction hasn't gone through properly",
+   "label": "pending_top_up",
+   "pred": "top_up_failed",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t030",
+   "text": "My card don't work.",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t031",
+   "text": "I have been waiting for my top-up to complete and it still hasn't gone through.",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": 0.81,
+   "source": "jev"
+  },
+  {
+   "id": "t032",
+   "text": "How long do top-ups take to go through",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": 0.99,
+   "source": "jev"
+  },
+  {
+   "id": "t033",
+   "text": "Hi, Today i have tried to make payment by my new card, but payment got declined many times. I am very disappointed, please look into this.",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t034",
+   "text": "I am having problems with my physical card.",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t035",
+   "text": "The card payment is declined.  Please inform me why.",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t036",
+   "text": "My money transaction can't be seen by the person I sent it to",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t037",
+   "text": "How long should it take for my new card to arrive in them mail? What should I do if I never receive it?",
+   "label": "card_arrival",
+   "pred": "card_delivery_estimate",
+   "confidence": null,
+   "source": "agent"
+  },
+  {
+   "id": "t038",
+   "text": "I don't think my top up worked",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t039",
+   "text": "My top up is pending still",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t040",
+   "text": "Why hasn't my friend's transaction arrive yet?",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 0.99,
+   "source": "jev"
+  },
+  {
+   "id": "t041",
+   "text": "I made a transfer and they haven't received the money I sent them.",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t042",
+   "text": "Can you help me with my card, I think it's broke.",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t043",
+   "text": "Hi, is everything in good standing with my card? I am receiving multiple \"decline\" messages.",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": 0.88,
+   "source": "jev"
+  },
+  {
+   "id": "t044",
+   "text": "Why would a card payment be declined?",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t045",
+   "text": "I don't know why my credit card was declined while I was trying to top-up. Was it something on my end or was there something wrong with the top-up function?",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": 0.88,
+   "source": "jev"
+  },
+  {
+   "id": "t046",
+   "text": "How long after a failed topup will funds refurn to account",
+   "label": "pending_top_up",
+   "pred": "top_up_failed",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t047",
+   "text": "When will my new card arrive?",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "source": "agent"
+  },
+  {
+   "id": "t048",
+   "text": "When will I recieve my new card?",
+   "label": "card_arrival",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.67,
+   "source": "jev"
+  },
+  {
+   "id": "t049",
+   "text": "I got a €1 extra fee in my statement",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t050",
+   "text": "Should I keep waiting for my card to be delivered?",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": 0.97,
+   "source": "jev"
+  },
+  {
+   "id": "t051",
+   "text": "If my card payment isn't working what do I do?",
+   "label": "declined_card_payment",
+   "pred": "card_not_working",
+   "confidence": null,
+   "source": "agent"
+  },
+  {
+   "id": "t052",
+   "text": "How can I get my card to work?",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t053",
+   "text": "Why did my card payment get declined?",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t054",
+   "text": "What's the problem? My card keeps getting declined for top up. I need to know what is going on.",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": 0.98,
+   "source": "jev"
+  },
+  {
+   "id": "t055",
+   "text": "What is the estimated date for delivery to US?",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.98,
+   "source": "jev"
+  },
+  {
+   "id": "t056",
+   "text": "My transfer hasn't arrived",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 0.97,
+   "source": "jev"
+  },
+  {
+   "id": "t057",
+   "text": "Why did I get charged extra?",
+   "label": "card_payment_fee_charged",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.98,
+   "source": "jev"
+  },
+  {
+   "id": "t058",
+   "text": "Is there a reason my new card hasn't arrived?",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t059",
+   "text": "why is top up pending",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t060",
+   "text": "how to track the card you sent",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": 0.96,
+   "source": "jev"
+  },
+  {
+   "id": "t061",
+   "text": "Can you tell me how long it takes for a new card to come?",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.99,
+   "source": "jev"
+  },
+  {
+   "id": "t062",
+   "text": "How long is delivery to the US?",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t063",
+   "text": "Hello, a few days ago I transferred my rent check to my landlord, however, he is saying that it has not gone though. On my end everything looks fine and I double checked the account number. Is there anything else that could be holding up the check?",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t064",
+   "text": "Please sort your top up! My top up has been pending for an hour already. Can you please make it go through as soon as possible. I really need the money.",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t065",
+   "text": "Why isn't my pending transfer finished?",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t066",
+   "text": "Why has my card been charged an extra pound?",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.74,
+   "source": "jev"
+  },
+  {
+   "id": "t067",
+   "text": "Can you tell me why my card payment did not work?",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": 0.97,
+   "source": "jev"
+  },
+  {
+   "id": "t068",
+   "text": "Please help me!  My physical card isn't working right.",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t069",
+   "text": "Is there a reason there's an extra fee on my statement?",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t070",
+   "text": "When are cards shipped?",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.83,
+   "source": "jev"
+  },
+  {
+   "id": "t071",
+   "text": "Can I track my card while it is in the process of delivery?",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": 0.9,
+   "source": "jev"
+  },
+  {
+   "id": "t072",
+   "text": "Is it possible to track the card you sent me?",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": 0.93,
+   "source": "jev"
+  },
+  {
+   "id": "t073",
+   "text": "Why am I getting charged more for using my card?",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.92,
+   "source": "jev"
+  },
+  {
+   "id": "t074",
+   "text": "I tried to top up but the app rejected it.",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t075",
+   "text": "Something's wrong my card won't work.",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t076",
+   "text": "My card payment has been declined, why?",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t077",
+   "text": "I keep trying to make a payment, but it doesn't work.",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": 0.82,
+   "source": "jev"
+  },
+  {
+   "id": "t078",
+   "text": "What is the $1 transaction on my account?",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t079",
+   "text": "What's the tracking on the card you sent?",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": 0.86,
+   "source": "jev"
+  },
+  {
+   "id": "t080",
+   "text": "How long will my transfer stay pending?",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t081",
+   "text": "I believe my top up has failed",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t082",
+   "text": "How long does it take for a top up to be approved?",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t083",
+   "text": "i put money on my card and i dont see it on the balance",
+   "label": "pending_top_up",
+   "pred": "top_up_failed",
+   "confidence": null,
+   "source": "agent"
+  },
+  {
+   "id": "t084",
+   "text": "I was issued a card about a week ago. why hasn't it come in yet?",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t085",
+   "text": "Can it be delivered on a certain date?",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.77,
+   "source": "jev"
+  },
+  {
+   "id": "t086",
+   "text": "When using my card I was charged a fee for doing so, why?",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t087",
+   "text": "Can you tell me why my top-up failed?",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t088",
+   "text": "why was i charged a small amount",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.98,
+   "source": "jev"
+  },
+  {
+   "id": "t089",
+   "text": "How long does my top up pending last?",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t090",
+   "text": "I need to know why a money transfer is available.",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": 0.91,
+   "source": "jev"
+  },
+  {
+   "id": "t091",
+   "text": "Why has my top-up not worked?",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t092",
+   "text": "Top-up is loaded into the card and no update.",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": null,
+   "source": "agent"
+  },
+  {
+   "id": "t093",
+   "text": "There is an extra 1£ charge on my app. Why did you charge me extra?",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.94,
+   "source": "jev"
+  },
+  {
+   "id": "t094",
+   "text": "How long will my transfer be pending?",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t095",
+   "text": "Can you tell me why my credit card was declined while trying to top-up?",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": 0.7,
+   "source": "jev"
+  },
+  {
+   "id": "t096",
+   "text": "How long does it typically take a transfer to go through?  I sent some money to a friend earlier today, and she really needs it.  It still is a pending transfer, even though I sent it a few hours ago.",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "pending_transfer",
+   "confidence": 0.98,
+   "source": "jev"
+  },
+  {
+   "id": "t097",
+   "text": "I had to pay one pound more than the set price!",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.88,
+   "source": "jev"
+  },
+  {
+   "id": "t098",
+   "text": "How do I see what fees I am supposed to be charged on my account? I've noticed fees on some transactions, but not on others. This is very confusing and I cannot find a pattern to what I am being charged?",
+   "label": "card_payment_fee_charged",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.86,
+   "source": "jev"
+  },
+  {
+   "id": "t099",
+   "text": "My statement shows a 1£ purchase pending. I do not remember making this purchase, please let me know what this is about.",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t100",
+   "text": "I am being charged a pound out of nowhere. What is this?",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.98,
+   "source": "jev"
+  },
+  {
+   "id": "t101",
+   "text": "can I choose delivery times to suite me?",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.67,
+   "source": "jev"
+  },
+  {
+   "id": "t102",
+   "text": "What's the expected wait time to recieve my new card?",
+   "label": "card_arrival",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.98,
+   "source": "jev"
+  },
+  {
+   "id": "t103",
+   "text": "Please send my card as quickly as possible.",
+   "label": "card_delivery_estimate",
+   "pred": "card_arrival",
+   "confidence": 0.98,
+   "source": "jev"
+  },
+  {
+   "id": "t104",
+   "text": "I topped up and went to buy something, but it says that my funds are pending. Is there a way to quicken this process?",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": 0.99,
+   "source": "jev"
+  },
+  {
+   "id": "t105",
+   "text": "HOW LONG TO TAKE THE TIME TO SOLVE",
+   "label": "card_not_working",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "source": "agent"
+  },
+  {
+   "id": "t106",
+   "text": "I paid with my card and was charged extra",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.78,
+   "source": "jev"
+  },
+  {
+   "id": "t107",
+   "text": "Why do I have to pay extra for using my card?",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.98,
+   "source": "jev"
+  },
+  {
+   "id": "t108",
+   "text": "Why has my card declined",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": 0.98,
+   "source": "jev"
+  },
+  {
+   "id": "t109",
+   "text": "The money has not yet been placed in recipients account.",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 0.99,
+   "source": "jev"
+  },
+  {
+   "id": "t110",
+   "text": "Card payment didn't go through.",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": 0.99,
+   "source": "jev"
+  },
+  {
+   "id": "t111",
+   "text": "The top-up is broken.",
+   "label": "pending_top_up",
+   "pred": "top_up_failed",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t112",
+   "text": "I am still waiting for a money transfer to process.",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": 0.98,
+   "source": "jev"
+  },
+  {
+   "id": "t113",
+   "text": "Why was I charged a fee for my card payment?",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t114",
+   "text": "How long does EU transfer take? I bought something online a couple days ago , sent the money immediately online but the seller says it is still not there yet",
+   "label": "pending_transfer",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 0.99,
+   "source": "jev"
+  },
+  {
+   "id": "t115",
+   "text": "Why isn't my card working? I was pumped to use my new card but it keeps getting declined. Help please.",
+   "label": "declined_card_payment",
+   "pred": "card_not_working",
+   "confidence": 0.64,
+   "source": "jev"
+  },
+  {
+   "id": "t116",
+   "text": "I noticed an extra fee when I paid with my card.",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t117",
+   "text": "I have a friend who needs money as soon as possibly. If I were to transfer it how long will it take to get to her?",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "source": "agent"
+  },
+  {
+   "id": "t118",
+   "text": "Can you tell me whats going on with my card it seems to be not working?",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t119",
+   "text": "I recently purchased something and the seller says my money has not arrived yet. It was in EU's. How long does this take?",
+   "label": "pending_transfer",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 0.98,
+   "source": "jev"
+  },
+  {
+   "id": "t120",
+   "text": "I was charged for using my card?",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.96,
+   "source": "jev"
+  },
+  {
+   "id": "t121",
+   "text": "My top up was denied",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t122",
+   "text": "My card payment doesn't work.",
+   "label": "declined_card_payment",
+   "pred": "card_not_working",
+   "confidence": null,
+   "source": "agent"
+  },
+  {
+   "id": "t123",
+   "text": "I can't figure out why a transfer is still pending?",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t124",
+   "text": "My money hasn't been deposited yet. When will it be?",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": null,
+   "source": "agent"
+  },
+  {
+   "id": "t125",
+   "text": "why has a transaction to a friend been delayed?",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "pending_transfer",
+   "confidence": 0.63,
+   "source": "jev"
+  },
+  {
+   "id": "t126",
+   "text": "When can I expect my card? I live in the US.",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.78,
+   "source": "jev"
+  },
+  {
+   "id": "t127",
+   "text": "How long should it take for a transfer to go through? I have been waiting a while.",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "pending_transfer",
+   "confidence": 0.91,
+   "source": "jev"
+  },
+  {
+   "id": "t128",
+   "text": "Even though I added money ey to the card, I couldn't use it",
+   "label": "pending_top_up",
+   "pred": "card_not_working",
+   "confidence": 0.81,
+   "source": "jev"
+  },
+  {
+   "id": "t129",
+   "text": "Could you please recommend what I should do if my card keeps getting declined?  I planned to top-up today but I am unable to get it to work.  I need a fast solution to this problem.",
+   "label": "top_up_failed",
+   "pred": "declined_card_payment",
+   "confidence": null,
+   "source": "agent"
+  },
+  {
+   "id": "t130",
+   "text": "I do not know where the transaction is.",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "source": "agent"
+  },
+  {
+   "id": "t131",
+   "text": "How long will it take for my top up to work? It's still pending",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t132",
+   "text": "There is an unexplained $1 charge on my statement, can you please explain this to me?",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t133",
+   "text": "Is my card lost? I am still waiting for it to be delivered.",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t134",
+   "text": "I was spending cash with my card and got a fee.",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t135",
+   "text": "I have been trying unsuccessfully to top-up my card.  Is the system down or not working properly?",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t136",
+   "text": "When should I expect my card to arrive?",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.8,
+   "source": "jev"
+  },
+  {
+   "id": "t137",
+   "text": "Why is the transaction to my friend still pending?",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "pending_transfer",
+   "confidence": 0.98,
+   "source": "jev"
+  },
+  {
+   "id": "t138",
+   "text": "My transfer hasn't appeared yet",
+   "label": "pending_transfer",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": null,
+   "source": "agent"
+  },
+  {
+   "id": "t139",
+   "text": "Why hasn't the money transfer arrived yet?",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 0.87,
+   "source": "jev"
+  },
+  {
+   "id": "t140",
+   "text": "What do I need to do to get my new card which I have requested 2 weeks ago?",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": 0.99,
+   "source": "jev"
+  },
+  {
+   "id": "t141",
+   "text": "my card payment has been declined, do you know why?",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t142",
+   "text": "I need help with understanding why my card is not working.",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t143",
+   "text": "Transfers may show up as pending for up to one business day while they are processed, and then they'll depart for the beneficiary accounts. Please confirm that you have correctly entered your account details. SEPA transfers typically take up to two working days, while SWIFT transfers can take up to five working days.",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": 0.94,
+   "source": "jev"
+  },
+  {
+   "id": "t144",
+   "text": "Why was my account assessed a fee?",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.98,
+   "source": "jev"
+  },
+  {
+   "id": "t145",
+   "text": "There is a pending payment on my account that is very strange. I don't remember making this and it won't go away. Can you help me figure this out?",
+   "label": "extra_charge_on_statement",
+   "pred": "pending_transfer",
+   "confidence": 0.77,
+   "source": "jev"
+  },
+  {
+   "id": "t146",
+   "text": "When will my top-up happen?",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t147",
+   "text": "Will I have to wait much longer for my new card to arrive?",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "source": "agent"
+  },
+  {
+   "id": "t148",
+   "text": "Why did my credit card get declined for top up?",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": 0.92,
+   "source": "jev"
+  },
+  {
+   "id": "t149",
+   "text": "I saw a fee on my app from one of my payments and I wasn't sure where it came from. Is there a way you can tell me when there's an additional fee for my payments?",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.92,
+   "source": "jev"
+  },
+  {
+   "id": "t150",
+   "text": "Can you explain to me why a top-up would still be pending?",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t151",
+   "text": "Today I was out eating and my card was declined. Why's that?",
+   "label": "card_not_working",
+   "pred": "declined_card_payment",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t152",
+   "text": "Do I have a say when it's delivered?",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": null,
+   "source": "agent"
+  },
+  {
+   "id": "t153",
+   "text": "I tried using my credit card with top up but it didn't work! I thought it was supposed to?",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": 0.98,
+   "source": "jev"
+  },
+  {
+   "id": "t154",
+   "text": "I need assistance finding out why I am unable to top-up my card, it keeps getting refused.  It is extremely imperative I get this resolved quickly.",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t155",
+   "text": "Can you tell me why my card is not working? I keep trying to use it but it keeps rejecting my payment. I am being careful and entering the info correctly but it still happens.",
+   "label": "declined_card_payment",
+   "pred": "card_not_working",
+   "confidence": null,
+   "source": "agent"
+  },
+  {
+   "id": "t156",
+   "text": "Can I track the card you sent to me?",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": 0.94,
+   "source": "jev"
+  },
+  {
+   "id": "t157",
+   "text": "I do not know why I was charged for the $1 transaction.",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.87,
+   "source": "jev"
+  },
+  {
+   "id": "t158",
+   "text": "€1 was in my statement as an extra fee.",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t159",
+   "text": "Why did I get charged a fee on my card?",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.97,
+   "source": "jev"
+  },
+  {
+   "id": "t160",
+   "text": "My card was declined at a restaurant today and I am not sure why.",
+   "label": "card_not_working",
+   "pred": "declined_card_payment",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t161",
+   "text": "I'm not sure if my pop-up went through.",
+   "label": "top_up_failed",
+   "pred": "pending_top_up",
+   "confidence": null,
+   "source": "agent"
+  },
+  {
+   "id": "t162",
+   "text": "I see I was charged $1 for a transaction.",
+   "label": "extra_charge_on_statement",
+   "pred": "card_payment_fee_charged",
+   "confidence": null,
+   "source": "agent"
+  },
+  {
+   "id": "t163",
+   "text": "My account was charged a fee. When did you start charging extra for card payments?",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.99,
+   "source": "jev"
+  },
+  {
+   "id": "t164",
+   "text": "Where did the money transfer go?",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 0.7,
+   "source": "jev"
+  },
+  {
+   "id": "t165",
+   "text": "Need help to get my card to work.",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t166",
+   "text": "Why is it taking so long for my pending transaction to post as cleared?",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": 0.86,
+   "source": "jev"
+  },
+  {
+   "id": "t167",
+   "text": "Why hasn't arrived yet a transaction I did to my friend?",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 0.93,
+   "source": "jev"
+  },
+  {
+   "id": "t168",
+   "text": "There must have been a mistake, why was I charged an extra pound?",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": 0.93,
+   "source": "jev"
+  },
+  {
+   "id": "t169",
+   "text": "Hello, I went ahead and checked my account details to be sure, and they are definitely correct.  I've had a transfer pending for a while, and I can't understand why it hasn't gone through yet.",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t170",
+   "text": "The top up failed",
+   "label": "top_up_failed",
+   "pred": "top_up_failed",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t171",
+   "text": "Can I use app to reset PIN attempts?",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": 0.99,
+   "source": "jev"
+  },
+  {
+   "id": "t172",
+   "text": "There is a pending 1£ charge on my statement.  I haven't purchased anything for 1£.  Why is it on my statement?",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t173",
+   "text": "How long will my top-up be pending?",
+   "label": "pending_top_up",
+   "pred": "pending_top_up",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t174",
+   "text": "Why was I charged an extra fee when using the card?",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.98,
+   "source": "jev"
+  },
+  {
+   "id": "t175",
+   "text": "How long until my card will get here?",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.93,
+   "source": "jev"
+  },
+  {
+   "id": "t176",
+   "text": "I bought something on line a and the seller hasn't received the money I sent could you please tell me how long an EU transfer takes?",
+   "label": "pending_transfer",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t177",
+   "text": "i've waited 2 days for a transfer to reach a retailers account, am i going to have to wait longer.",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 0.72,
+   "source": "jev"
+  },
+  {
+   "id": "t178",
+   "text": "Why does is payment not going through? Did my account get frozen or some other issue I don't know about. What can I do to fix this problem?",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": 0.93,
+   "source": "jev"
+  },
+  {
+   "id": "t179",
+   "text": "I am angry that I got charged for using my card.",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.99,
+   "source": "jev"
+  },
+  {
+   "id": "t180",
+   "text": "Where did this extra €1 fee on my statement come from?",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t181",
+   "text": "Why do I see an extra £1 charge on my statement?",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t182",
+   "text": "Why have you declined my card payment?",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t183",
+   "text": "Why is there a $1 charge on my statement?",
+   "label": "extra_charge_on_statement",
+   "pred": "extra_charge_on_statement",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t184",
+   "text": "Please explain the extra fee when I paid with the card.",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t185",
+   "text": "When will my card be delivered?",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.72,
+   "source": "jev"
+  },
+  {
+   "id": "t186",
+   "text": "I wasn't able to use my card today when I went out for lunch. Wondering why that is?",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": null,
+   "source": "agent"
+  },
+  {
+   "id": "t187",
+   "text": "I've been waiting a while for my card, is there a way to know when it will arrive?",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": null,
+   "source": "agent"
+  },
+  {
+   "id": "t188",
+   "text": "My card stopped working after multiple transactions. Why?",
+   "label": "card_not_working",
+   "pred": "card_not_working",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t189",
+   "text": "How come I have pending transfers?",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t190",
+   "text": "My payment was declined",
+   "label": "declined_card_payment",
+   "pred": "declined_card_payment",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t191",
+   "text": "Why isn't the recipient seeing the transaction? I just sent the money.",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "transfer_not_received_by_recipient",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t192",
+   "text": "I have been charged a fee, I didn't know about this fee before! When do you charge extra for card payments?",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.99,
+   "source": "jev"
+  },
+  {
+   "id": "t193",
+   "text": "I need my card right away.",
+   "label": "card_delivery_estimate",
+   "pred": "card_arrival",
+   "confidence": 0.99,
+   "source": "jev"
+  },
+  {
+   "id": "t194",
+   "text": "My card hasn't arrived.",
+   "label": "card_arrival",
+   "pred": "card_arrival",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t195",
+   "text": "Why is a transfer I did recently still processing?",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": 1.0,
+   "source": "jev"
+  },
+  {
+   "id": "t196",
+   "text": "How long will it take to have my card mailed to me?",
+   "label": "card_delivery_estimate",
+   "pred": "card_delivery_estimate",
+   "confidence": 0.99,
+   "source": "jev"
+  },
+  {
+   "id": "t197",
+   "text": "Why are there fees for using a card?",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.96,
+   "source": "jev"
+  },
+  {
+   "id": "t198",
+   "text": "How much time do transfers typically take? I sent money to a friend who needs it urgently. It's been hours and has not gone through.",
+   "label": "transfer_not_received_by_recipient",
+   "pred": "pending_transfer",
+   "confidence": null,
+   "source": "agent"
+  },
+  {
+   "id": "t199",
+   "text": "I didn't know I was going to get charged to use my card.",
+   "label": "card_payment_fee_charged",
+   "pred": "card_payment_fee_charged",
+   "confidence": 0.98,
+   "source": "jev"
+  },
+  {
+   "id": "t200",
+   "text": "A transfer to my account shows as still pending and I wanted to know how long it is suppose to take to clear.",
+   "label": "pending_transfer",
+   "pred": "pending_transfer",
+   "confidence": 1.0,
+   "source": "jev"
+  }
+ ]
+}

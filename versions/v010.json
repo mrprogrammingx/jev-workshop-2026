@@ -1,0 +1,23 @@
+{
+ "id": "v010",
+ "parent": "v001",
+ "engine": "jev",
+ "route": "typesafe",
+ "model": "jev-1.14.0",
+ "comment": "Round-2 variant 4: v001 with every description cut to about 8 words, to lower Jev input tokens (cost) while keeping accuracy.",
+ "state_template": "Message from a customer to a bank's support chat:\n{text}",
+ "instructions": "What does the customer want help with?",
+ "options": {
+  "card_arrival": "Waiting for an ordered card that has not arrived.",
+  "card_delivery_estimate": "Asks how long card delivery usually takes.",
+  "card_not_working": "The customer's card is not working.",
+  "declined_card_payment": "A payment made with the card was declined.",
+  "pending_transfer": "A transfer still shows as pending.",
+  "transfer_not_received_by_recipient": "Recipient has not received the money transfer.",
+  "pending_top_up": "A top-up still shows as pending.",
+  "top_up_failed": "A top-up attempt did not work.",
+  "card_payment_fee_charged": "Charged a fee for paying by card.",
+  "extra_charge_on_statement": "An unexpected extra charge appears on the statement."
+ },
+ "final": false
+}

@@ -1,0 +1,140 @@
+{
+ "split": "train",
+ "jev_run": "r0002",
+ "points": [
+  {
+   "T": 0.5,
+   "deferred": 0.055,
+   "n_deferred": 11,
+   "accuracy": 0.835,
+   "macro_f1": 0.8314150242550575,
+   "jev_cost_usd": 0.004521174,
+   "agent_cost_usd_est": 0.002992,
+   "agent_tokens_in_est": 418,
+   "agent_tokens_out_est": 66,
+   "cost_usd": 0.007513174,
+   "cost_per_1000": 0.03756587
+  },
+  {
+   "T": 0.55,
+   "deferred": 0.07,
+   "n_deferred": 14,
+   "accuracy": 0.835,
+   "macro_f1": 0.8314150242550575,
+   "jev_cost_usd": 0.004521174,
+   "agent_cost_usd_est": 0.003773,
+   "agent_tokens_in_est": 514,
+   "agent_tokens_out_est": 86,
+   "cost_usd": 0.008294174,
+   "cost_per_1000": 0.04147087
+  },
+  {
+   "T": 0.6,
+   "deferred": 0.1,
+   "n_deferred": 20,
+   "accuracy": 0.845,
+   "macro_f1": 0.8430055408141026,
+   "jev_cost_usd": 0.004521174,
+   "agent_cost_usd_est": 0.004895,
+   "agent_tokens_in_est": 638,
+   "agent_tokens_out_est": 117,
+   "cost_usd": 0.009416174,
+   "cost_per_1000": 0.04708087
+  },
+  {
+   "T": 0.65,
+   "deferred": 0.115,
+   "n_deferred": 23,
+   "accuracy": 0.845,
+   "macro_f1": 0.8430055408141026,
+   "jev_cost_usd": 0.004521174,
+   "agent_cost_usd_est": 0.00547,
+   "agent_tokens_in_est": 692,
+   "agent_tokens_out_est": 135,
+   "cost_usd": 0.009991174,
+   "cost_per_1000": 0.04995587
+  },
+  {
+   "T": 0.7,
+   "deferred": 0.125,
+   "n_deferred": 25,
+   "accuracy": 0.85,
+   "macro_f1": 0.8484725521662438,
+   "jev_cost_usd": 0.004521174,
+   "agent_cost_usd_est": 0.005784,
+   "agent_tokens_in_est": 714,
+   "agent_tokens_out_est": 146,
+   "cost_usd": 0.010305174,
+   "cost_per_1000": 0.05152587
+  },
+  {
+   "T": 0.75,
+   "deferred": 0.155,
+   "n_deferred": 31,
+   "accuracy": 0.845,
+   "macro_f1": 0.8424604087362978,
+   "jev_cost_usd": 0.004521174,
+   "agent_cost_usd_est": 0.0070880000000000006,
+   "agent_tokens_in_est": 804,
+   "agent_tokens_out_est": 194,
+   "cost_usd": 0.011609174,
+   "cost_per_1000": 0.05804587
+  },
+  {
+   "T": 0.8,
+   "deferred": 0.175,
+   "n_deferred": 35,
+   "accuracy": 0.85,
+   "macro_f1": 0.8464342117549128,
+   "jev_cost_usd": 0.004521174,
+   "agent_cost_usd_est": 0.007965999999999999,
+   "agent_tokens_in_est": 878,
+   "agent_tokens_out_est": 223,
+   "cost_usd": 0.012487174,
+   "cost_per_1000": 0.062435870000000004
+  },
+  {
+   "T": 0.85,
+   "deferred": 0.21,
+   "n_deferred": 42,
+   "accuracy": 0.845,
+   "macro_f1": 0.8406240861871377,
+   "jev_cost_usd": 0.004521174,
+   "agent_cost_usd_est": 0.009304,
+   "agent_tokens_in_est": 985,
+   "agent_tokens_out_est": 268,
+   "cost_usd": 0.013825173999999999,
+   "cost_per_1000": 0.06912586999999999
+  },
+  {
+   "T": 0.9,
+   "deferred": 0.26,
+   "n_deferred": 52,
+   "accuracy": 0.855,
+   "macro_f1": 0.8503108563156283,
+   "jev_cost_usd": 0.004521174,
+   "agent_cost_usd_est": 0.012577000000000001,
+   "agent_tokens_in_est": 1470,
+   "agent_tokens_out_est": 335,
+   "cost_usd": 0.017098174,
+   "cost_per_1000": 0.08549087
+  }
+ ],
+ "jev_only": {
+  "accuracy": 0.825,
+  "macro_f1": 0.819939539150346,
+  "cost_per_1000": 0.02260587,
+  "deferred": 0.0
+ },
+ "chosen_T": 0.6,
+ "rule": "lowest T with accuracy within 1.0 pt of the best T and cost per 1,000 <= $0.08",
+ "rows_below_top_T": 52,
+ "agent_acc_on_those": 0.7692307692307693,
+ "jev_acc_on_those": 0.6538461538461539,
+ "agent_model": "claude-opus-5-5",
+ "agent_prices": {
+  "input_per_1m": 4.0,
+  "output_per_1m": 20.0
+ },
+ "cost_is_estimate": true
+}
